@@ -83,7 +83,7 @@ table{width:100%;table-layout:fixed;border-collapse:collapse}th{text-align:left;
 footer{position:relative;border-top:2px solid #000;padding:12px 0 40px}.stage-note{width:min(1200px,100% - 40px);margin:0 auto 30px;text-align:right;font-size:15px;color:var(--grey);line-height:1.45;min-height:2.9em}.stage{position:absolute;left:50%;transform:translateX(-50%);top:-150px;width:min(1200px,100% - 40px);height:150px;touch-action:pan-y}main{padding-bottom:180px!important}footer .in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 20px}footer nav a{display:block;padding:3px 0;color:#000;font-size:15px;text-decoration:none;line-height:1.3}footer a:hover{text-decoration:underline}footer p{grid-column:1/-1;color:var(--grey);font-size:15px}
 
 /* guided experiments */
-.labs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.labcard{display:flex;flex-direction:column;border:2px solid #000;color:#000;text-decoration:none}.labcard canvas{width:100%;aspect-ratio:1.5;border-bottom:2px solid #000}.labcard>div{padding:14px 20px 18px}.labcard h3{font-size:23px;margin-bottom:6px}.labcard:hover h3{text-decoration:underline}.labcard:hover{box-shadow:5px 5px 0 #000}.labcard .meta{color:var(--grey);font-size:15px;margin-top:8px}.cols .labs{grid-template-columns:minmax(0,420px)}
+.labs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.labs.many{grid-template-columns:repeat(3,minmax(0,1fr))}.cols .labs.many{grid-template-columns:repeat(2,minmax(0,1fr))}.labs.many h3{font-size:20px}.labcard{display:flex;flex-direction:column;border:2px solid #000;color:#000;text-decoration:none}.labcard canvas{width:100%;aspect-ratio:1.5;border-bottom:2px solid #000}.labcard>div{padding:14px 20px 18px}.labcard h3{font-size:23px;margin-bottom:6px}.labcard:hover h3{text-decoration:underline}.labcard:hover{box-shadow:5px 5px 0 #000}.labcard .meta{color:var(--grey);font-size:15px;margin-top:8px}.cols .labs{grid-template-columns:minmax(0,420px)}
 .lab{border:2px solid #000}.chaps{display:flex;border-bottom:2px solid #000}.chaps button{flex:1;display:flex;align-items:center;gap:10px;text-align:left;background:#fff;border:0;border-left:2px solid #000;padding:10px 14px;line-height:1.25}.chaps button:first-child{border-left:0}.chaps b{flex:0 0 auto;width:28px;height:28px;border:2px solid #000;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#fff}.chaps .was b{background:#86d67f}.chaps [aria-current]{background:var(--yellow);font-weight:700}
 .floor{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.scene{background:#faf8fb;border-right:2px solid #000;display:flex;flex-direction:column}.scene canvas{width:100%;aspect-ratio:1.5}.scene canvas:focus-visible{outline-offset:-4px}.ctl{flex:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;padding:12px 18px;border-top:2px solid #000;min-height:68px;background:#faf8fb}.ctl:empty{display:none}.ctl label{flex:1 1 220px;display:grid;grid-template-columns:auto 1fr;column-gap:10px;line-height:1.3}.ctl label b{text-align:right}.ctl input{grid-column:1/-1;width:100%;height:28px;accent-color:#000}
 .ctl button,.picks2 button,.opts button,.step button{border:2px solid #000;background:#fff;padding:7px 14px;line-height:1.3}.ctl button:hover,.picks2 button:hover,.opts button:not(:disabled):hover{background:var(--yellow)}.picks2{display:flex;flex-wrap:wrap;gap:10px}.picks2 [aria-pressed]{background:var(--yellow)}
@@ -107,9 +107,9 @@ footer{position:relative;border-top:2px solid #000;padding:12px 0 40px}.stage-no
   .hero,.bench,.head.two,.cols,.paths,.ai-manim,.floor,.after,.walk,.duo2{grid-template-columns:minmax(0,1fr)}.head.two{gap:22px}.cols{gap:24px}.toc,.filters{position:static;max-height:none}.toc{display:flex;flex-wrap:wrap;gap:0 18px}.toc a{border:0;padding:5px 0;text-decoration:underline;gap:5px}.toc a[aria-current]{padding:5px 8px}
   .filters summary{display:block;border:2px solid #000;padding:9px 12px}.filters>div{padding:12px 0}.head .shot{max-width:380px}footer .in{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:1110px){.scene{border-right:0;border-bottom:2px solid #000}.story{min-height:0}.studies{columns:1}.labs{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:minmax(0,1fr)}.worlds{grid-template-columns:repeat(2,minmax(0,1fr))}.after{gap:30px}.goal{min-height:0}.code{border-bottom:2px solid #000}}
+@media(max-width:1110px){.scene{border-right:0;border-bottom:2px solid #000}.story{min-height:0}.studies{columns:1}.labs,.labs.many{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:minmax(0,1fr)}.worlds{grid-template-columns:repeat(2,minmax(0,1fr))}.after{gap:30px}.goal{min-height:0}.code{border-bottom:2px solid #000}}
 @media(max-width:759px){.bot{display:none}.tl ol{display:block;border-left:4px solid #000;margin-left:12px}.tl button{display:flex;align-items:center;gap:10px;text-align:left;padding:7px 0}.lane{height:auto;border:0!important;margin:0 0 0 -14px;flex:0 0 auto}.lane i{position:static;display:block;margin:0}.lane::after{display:none}.tl small{flex:0 0 112px}.tl small span{display:inline}.tl b{padding:2px 6px;font-size:16px}.tlcard{margin:4px 0 10px 16px;padding:10px 14px}}
-@media(max-width:620px){.memes{columns:1}.pics{grid-template-columns:minmax(0,1fr)!important}.list .pics a{gap:9px;font-size:15px}.list .pics canvas{width:60px!important;height:40px}.labs,.worlds{grid-template-columns:minmax(0,1fr)}.chaps span{display:none}.chaps button{justify-content:center;padding:9px 4px}.line .all{margin-left:0}.story{padding:16px}.step{flex-wrap:wrap}.walk pre,.duo2 pre{font-size:14px}.asks{grid-template-columns:minmax(0,1fr)}.chapters{columns:1}.life li{grid-template-columns:60px minmax(0,1fr)}.duo>div{grid-template-columns:minmax(0,1fr)}.duo .shot{max-width:260px}
+@media(max-width:620px){.memes{columns:1}.pics{grid-template-columns:minmax(0,1fr)!important}.list .pics a{gap:9px;font-size:15px}.list .pics canvas{width:60px!important;height:40px}.labs,.labs.many,.cols .labs.many,.worlds{grid-template-columns:minmax(0,1fr)}.chaps span{display:none}.chaps button{justify-content:center;padding:9px 4px}.line .all{margin-left:0}.story{padding:16px}.step{flex-wrap:wrap}.walk pre,.duo2 pre{font-size:14px}.asks{grid-template-columns:minmax(0,1fr)}.chapters{columns:1}.life li{grid-template-columns:60px minmax(0,1fr)}.duo>div{grid-template-columns:minmax(0,1fr)}.duo .shot{max-width:260px}
   body{font-size:16px}.in,main{width:calc(100% - 32px)}main{padding-top:18px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;margin-top:22px}.short{grid-template-columns:minmax(0,1fr)}.who{grid-template-columns:minmax(0,1fr);gap:14px}.who canvas{width:84px;height:84px}.books,.sites,.lessons,.courses>li{grid-template-columns:minmax(0,1fr)}.picktips{columns:1}.picks details>div{padding-left:16px}.find.big button{padding:0 14px}.find.big input{font-size:17px}
   .row{flex-wrap:wrap;gap:2px 12px}.row>div{flex-basis:70%}.row em{flex:1 0 100%}.list li{grid-template-columns:96px minmax(0,1fr);gap:14px}.list h2{font-size:21px}.list li>div{overflow-wrap:anywhere}.news li{grid-template-columns:minmax(0,1fr);gap:0}.ai-bars div span{grid-column:1/-1}
 }
@@ -676,6 +676,32 @@ const ASKS = [
     { id: 'hanoi', l: 's', t: 'Հանոյի աշտարակը', v: 'mFfO9URgqX8', from: 45, min: 5, q: 'Երեք ձող, մեկի վրա՝ n սկավառակ, ներքևում ամենամեծը։ Ամեն քայլին տեղափոխում ենք մեկ սկավառակ, և մեծը չի կարելի դնել փոքրի վրա։ Միշտ հնարավո՞ր է ամբողջ աշտարակը տեղափոխել մեկ այլ ձողի վրա։', a: 'Այո, և բավական է 2ⁿ - 1 քայլ։' },
 ];
 
+// Covers of the experiments of linear algebra. The rules of art.js hold: u from 0 to 1, the last frame is the first.
+Object.assign(ART, (() => {
+    const { path, disc, box, text, at, up, arrow, critter, star, ground, C: { K, W, Y, M, S, P, O, G, V, B, R } } = ART.pen;
+    const net = (c, ox, oy, a, b, col = '#cbbbe6', w = 1.8) => { const to = (x, y) => [ox + x * a[0] + y * b[0], oy + x * a[1] + y * b[1]]; for (let i = -9; i <= 9; i++) { path(c, [to(i, -9), to(i, 9)], { w, s: col }); path(c, [to(-9, i), to(9, i)], { w, s: col }); } return to; }, bold = (c, x, y, X, Y, col, w = 6) => { arrow(c, x, y, X, Y, { w: w + 5, h: 16 }); arrow(c, x, y, X, Y, { w, s: col, h: 16 }); };
+    return {
+        'lab-span'(c, u) {   // one pink step, two blue ones, and the star is there
+            ground(c, '#fff'); const a = [58, -26], b = [-32, -32], to = net(c, -30, 66, a, b), k = [up(u, .06, .2), up(u, .24, .38), up(u, .4, .54)], back = up(u, .88, .98), x = k[0] * (1 - back), y = (k[1] + k[2]) * (1 - back), [X, Y1] = to(x, y), end = to(1, 2), won = u > .55 && u < .88;
+            star(c, end[0], end[1], 20 + 2 * Math.sin(u * TAU * 3)); if (x > .04) bold(c, ...to(0, 0), ...to(x, 0), M); if (y > .04) bold(c, ...to(x, 0), ...to(x, y), B); disc(c, ...to(0, 0), 5.5, W, 3.5); critter(c, 3, X, Y1 - (won ? Math.abs(Math.sin(u * TAU * 7)) * 8 : 0), 25, M, { u, look: { x: .4, y: -.8 }, arms: won ? [[-27, -18], [27, -18]] : [] });
+        },
+        'lab-det'(c, u) {   // Armenia is stretched and shrinks back; the number is the determinant
+            ground(c, '#fff'); const w = .5 - .5 * Math.cos(u * TAU), q = Math.sin(u * TAU), a = [1 + .75 * w, -.16 * q], b = [.42 * q, 1 + .1 * w], z = 68, to = ([x, y]) => [-14 + z * (x * a[0] + y * b[0]), 4 - z * (x * a[1] + y * b[1])]; net(c, -14, 4, [z * .5 * a[0], -z * .5 * a[1]], [z * .5 * b[0], -z * .5 * b[1]]); path(c, LAND.border.map(to), { f: '#c4ebbf', w: 5 }); path(c, LAND.sevan.map(to), { f: S, w: 2.5 });
+            c.save(); c.transform(a[0], -a[1], -b[0], b[1], -14, 4); critter(c, 3, -4, 6, 15, Y, { u }); c.restore(); box(c, 76, -88, 64, 34, W, 4, 6); text(c, '× ' + String(Math.round((a[0] * b[1] - a[1] * b[0]) * 10) / 10).replace('.', ','), 108, -70, 21);
+        },
+        'lab-eigen'(c, u) {   // the ring of arrows gathers on one line and opens again
+            ground(c, '#fff'); path(c, [[-130, 130], [130, -130]], { w: 15, s: Y }); const p = 4.2 * (up(u, .08, .6) - up(u, .84, .99)), k = Math.exp(p * Math.log(3)); for (let i = 0; i < 16; i++) { const q = i * TAU / 16 + .1, s = (Math.cos(q) + Math.sin(q)) * k, d = Math.cos(q) - Math.sin(q), x = s + d, y = s - d, l = Math.hypot(x, y); bold(c, 26 * x / l, -26 * y / l, 84 * x / l, -84 * y / l, [M, B, G, O][i % 4], 4.5); }
+            critter(c, 0, 0, 24, 24, S, { u, legs: false, look: { x: .7, y: -.7 } });
+        },
+        'lab-shadow'(c, u) {   // the arrow swings, its shadow grows, vanishes and comes out on the other side
+            ground(c, '#dff0ff'); path(c, [[-160, 62], [160, 62], [160, 110], [-160, 110]], { f: '#cfe9c6', w: 6 }); const a = .95 * Math.sin(u * TAU), x = -6 + 122 * Math.sin(a), y = 62 - 122 * Math.cos(a); for (let i = 0; i < 8; i++) path(c, [[-122 + i * 35, -52], [-122 + i * 35, 52]], { w: 3, s: '#f1d560' }); path(c, [[-6, 62], [x, 62]], { w: 13, s: V }); c.setLineDash([6, 6]); path(c, [[x, y], [x, 60]], { w: 3 }); c.setLineDash([]); bold(c, -6, 62, x, y, M, 7); disc(c, -6, 62, 6, W, 4); critter(c, 0, x, -52, 20, Y, { u, legs: false, look: { x: 0, y: .9 } });
+        },
+        'lab-basis'(c, u) {   // the grid leans over and the star stays; only its numbers change
+            ground(c, '#fff'); const p = up(u, .14, .4) - up(u, .72, .96), z = 34, a = [z, -z * p], b = [-z * p, -z], to = net(c, -44, 56, a, b, '#cbbbe6', 2), x = -44 + z, y = 56 - 3 * z; bold(c, ...to(0, 0), ...to(1, 0), M); bold(c, ...to(0, 0), ...to(0, 1), B); star(c, x, y, 21); const s = p < .02 ? '(1; 3)' : p > .98 ? '(2; 1)' : '…'; box(c, 34, -74, 92, 42, p > .98 ? '#dccdf3' : '#ece8ef', 4, 6); text(c, s, 80, -52, 24); critter(c, 5, 104, 92, 24, G, { u, look: { x: -1, y: -.7 } });
+        },
+    };
+})());
+
 // Above the footer of every section there is a small piece of mathematics that can be touched, and a line of text under it says what it is.
 // Each scene: make(W) its state; draw(c, W, s, m, t, dt) once a frame; hot(s, x, y, W) can this spot be pressed; down, move, up(s, x, y, W); note(s, W) the text.
 // The ground is y = 0 and up is negative, 1 unit = 1 pixel, W the width, the strip is 150 high. m: the pointer { x, y, on }, anywhere on the page.
@@ -801,6 +827,34 @@ function drawFoot(now) {   // with reduced motion it moves only for a few second
     const note = foot.F.note(foot.s, W), el = $('.stage-note'); if (el.textContent !== note) el.textContent = note;
 }
 
+// What the experiments of linear algebra share: a plane with a grid, arrows that are dragged by their tips, and the way their numbers are written.
+// A scene keeps its frame in s.g (origin and unit). s.free lists the vectors of s that may be dragged now; an experiment gets the dragging with ...PLANE.hands
+const PLANE = (() => {
+    const f = v => String(Math.round(v * 100) / 100 || 0).replace('.', ','), INK = { a: '#b02590', b: '#2f57c9', c: '#a85f00' };
+    const T = {
+        f, INK, pair: v => `(${f(v[0])}; ${f(v[1])})`, ink: (k, t) => `<b style="color:${INK[k]}">${t}</b>`,
+        // x, y: where the origin stands in the picture; u, v: pixels in one unit on the wide and on the phone picture
+        set: (s, W, H, { x = .5, y = .58, u = 84, v = 60 } = {}) => s.g = { U: W < 500 ? v : u, ox: Math.round(W * x), oy: Math.round(H * y), W, H },
+        at: (g, [x, y]) => [g.ox + g.U * x, g.oy - g.U * y], un: (g, X, Y) => [(X - g.ox) / g.U, (g.oy - Y) / g.U],
+        snap: v => Math.abs(v - Math.round(v * 2) / 2) < .13 ? Math.round(v * 2) / 2 : v, det: (a, b) => a[0] * b[1] - a[1] * b[0], is: (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < .01, long: v => Math.hypot(...v),
+        keep: (g, [x, y]) => { const w = (Math.min(g.ox, g.W - g.ox) - 14) / g.U; return [clamp(x, -w, w), clamp(y, -(g.H - g.oy - 14) / g.U, (g.oy - 14) / g.U)]; },
+        paper(c, g, col = '#dcd8df') { const { path } = ART.pen, p = T.at; c.fillStyle = '#fff'; c.fillRect(0, 0, g.W, g.H); for (let i = -9; i <= 9; i++) { path(c, [p(g, [i, -9]), p(g, [i, 9])], { w: i ? 1 : 2.5, s: i ? col : '#aaa3b0' }); path(c, [p(g, [-9, i]), p(g, [9, i])], { w: i ? 1 : 2.5, s: i ? col : '#aaa3b0' }); } },
+        net(c, g, a, b, col = '#b79fd6') { const { path } = ART.pen, to = (x, y) => T.at(g, [x * a[0] + y * b[0], x * a[1] + y * b[1]]); for (let i = -14; i <= 14; i++) { path(c, [to(i, -14), to(i, 14)], { w: i ? 1.8 : 3, s: i ? col : '#7a5aa6' }); path(c, [to(-14, i), to(14, i)], { w: i ? 1.8 : 3, s: i ? col : '#7a5aa6' }); } },
+        vec(c, g, v, col, { from = [0, 0], w = 7 } = {}) { if (T.long(v) < .05) return; const { arrow } = ART.pen, p = T.at(g, from), q = T.at(g, [from[0] + v[0], from[1] + v[1]]); arrow(c, ...p, ...q, { w: w + 5, h: 20 }); arrow(c, ...p, ...q, { w, s: col, h: 20 }); },
+        knob(c, s, k, col) { const { disc, C } = ART.pen, [x, y] = T.at(s.g, s[k]); disc(c, x, y, s.pick === k && typeof lab !== 'undefined' && lab && document.activeElement === lab.cv ? 13 : 10, C.W, 4); disc(c, x, y, 4.5, col, 0); },
+        // a label in a corner of the picture
+        board(c, W, str, col, { y = 16, left = false, size = 21 } = {}) { const { box, text } = ART.pen; c.font = `700 ${size}px Sans, Georgia, serif`; const w = c.measureText(str).width + 26, x = left ? 14 : W - w - 14; box(c, x, y, w, 44, col, 4); text(c, str, x + w / 2, y + 23, size); },
+        // two columns of numbers in brackets, the matrix of the arrows a and b
+        table(c, a, b) { const { path, text } = ART.pen; c.fillStyle = 'rgba(255,255,255,.92)'; c.fillRect(10, 10, 152, 92); path(c, [[32, 18], [20, 18], [20, 94], [32, 94]], { w: 4 }); path(c, [[140, 18], [152, 18], [152, 94], [140, 94]], { w: 4 }); for (const [v, x, col] of [[a, 54, INK.a], [b, 112, INK.b]]) { text(c, f(v[0]), x, 38, 23, col); text(c, f(v[1]), x, 76, 23, col); } },
+    };
+    T.hands = {
+        near(s, x, y) { if (!s.g) return null; const l = (s.free || []).map(k => { const [X, Y] = T.at(s.g, s[k]); return [Math.hypot(X - x, Y - y), k]; }).sort((p, q) => p[0] - q[0])[0]; return l && l[0] < 34 ? l[1] : null; },
+        over(s, x, y) { return !!this.near(s, x, y); }, grab(s, x, y) { const k = this.near(s, x, y); if (k) s.pick = k; return k ? { k } : null; }, move(s, x, y, h) { s[h.k] = T.keep(s.g, T.un(s.g, x, y).map(T.snap)); },
+        key(s, dx, dy, enter) { const l = s.free || []; if (!l.length) return; if (!l.includes(s.pick)) s.pick = l[0]; if (enter) s.pick = l[(l.indexOf(s.pick) + 1) % l.length]; else { const v = s[s.pick]; s[s.pick] = T.keep(s.g, [Math.round((v[0] + dx * .5) * 2) / 2, Math.round((v[1] - dy * .5) * 2) / 2]); } },
+    };
+    return T;
+})();
+
 // How separate entries become one row: one lecturer or one source, then the courses, then the parts as small buttons («Մաթեմատիկական անալիզ 1 2 3 4»).
 // New entries need nothing here: whose() works out the usual cases. The table is for titles that hide who made the course.
 // [title, { who, course, part, lang, links (names for the buttons), note }]; '' for a note hides it.
@@ -915,6 +969,49 @@ const MORE_JOKES = [
     { title: 'Տոպոլոգի առավոտը', text: `Տոպոլոգն առավոտյան սուրճ է լցնում փքաբլիթի մեջ և կծում է բաժակը։ Մինչև ճաշ ոչինչ չի նկատում։` },
 ];
 
+// Change of basis: one star, two languages; then axes that make the equation of an egg simple
+const BASE = {
+    of: (a, b, p) => { const d = PLANE.det(a, b); return Math.abs(d) < .01 ? null : [PLANE.det(p, b) / d, PLANE.det(a, p) / d]; },   // the numbers of p in the basis a, b
+    oval: q => ({ A: 1 - Math.sin(q) * Math.cos(q), B: -Math.cos(2 * q), C: 1 + Math.sin(q) * Math.cos(q) }),   // x² - xy + y² = 3 in axes turned by q
+};
+const LAB_BASIS = {
+    id: 'basis', g: 'linear', t: 'Նույն աստղը, ուրիշ թվեր', d: 'Բազիսի փոփոխություն. ինչպես ընտրել լեզուն, որով խնդիրը հեշտ է։', l: 'u', min: 5, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|մատրից/,
+    videos: [['Բազիսի փոփոխություն', 'P2LTAUO1TdA', 'en', '3Blue1Brown']],
+    see: 'Աստղ երկու քարտեզի վրա՝ սովորական վանդակներով և թեք վանդակներով։ Սլաքների ստեղներով շարժիր ընտրված սլաքը կամ աստղը, Enter-ով անցիր հաջորդին',
+    chapters: [['Երկու լեզու', s => Object.assign(s, { view: 'map', a: [1, 1], b: [-1, 1], star: [1, 3], x: 0, y: 0, free: [], ask: true })], ['Ընտրիր ինքդ', s => Object.assign(s, { view: 'map', a: [1, 1], b: [-1, 1], star: [2, 1], free: ['a', 'b'], pick: 'a', ask: false })], ['Հարմար առանցքներ', s => Object.assign(s, { view: 'egg', q: 0, free: [] })]],
+    start: () => ({ view: 'map', a: [1, 1], b: [-1, 1], star: [1, 3], x: 0, y: 0, q: 0, free: [], pick: 'a', ask: true }),
+    steps: [
+        { c: 0, t: '<p>Նույն աստղը երկու քարտեզի վրա է։ Մոխրագույնով այն (1; 3) կետն է՝ 1 աջ, 3 վերև։ Մանուշակագույն քարտեզում քայլում են ուրիշ սլաքներով։</p>', do: 'Սահիչներով գտիր աստղի թվերը մանուշակագույն քարտեզում։', ok: s => s.x === 2 && s.y === 1, ctl: ['x', 'y'], after: () => '<p>(2; 1)։ Աստղը տեղից չշարժվեց, փոխվեց միայն լեզուն։ Սլաքների այս զույգը կոչվում է <b>բազիս</b>, իսկ թվերը՝ աստղի <b>կոորդինատներն</b> այդ բազիսում։</p>' },
+        { c: 0, t: '<p>Հիմա հակառակ ուղղությամբ թարգմանենք։ Քեզ ասել են, որ մանուշակագույն քարտեզում աստղը (-1; 2) կետում է։</p>', do: 'Քաշիր աստղն իր տեղը։', ok: s => PLANE.is(s.star, [-3, 1]), set: s => Object.assign(s, { free: ['star'], pick: 'star', ask: false, star: [1, 3] }), after: () => '<p>Մոխրագույնով սա (-3; 1) կետն է. -1 · (1; 1) + 2 · (-1; 1)։ Այս թարգմանությունը մատրիցով բազմապատկելն է. նրա սյունակները մանուշակագույն սլաքներն են։</p>' },
+        { c: 1, t: '<p>Բազիսը կարող ես ինքդ ընտրել, միայն թե երկու սլաքը նույն ուղղի վրա մի դիր։</p>', do: 'Շարժիր սլաքներն այնպես, որ աստղի թվերը դառնան (1; 1)։', ok: s => { const v = BASE.of(s.a, s.b, s.star); return !!v && PLANE.is(v, [1, 1]); }, after: () => '<p>Աստղը հիմա ուղիղ երկու սլաքի գումարն է։ Այսպիսի զույգեր անվերջ շատ կան, ուրեմն կարելի է ընտրել ամենահարմարը։</p>' },
+        { c: 2, t: '<p>Ահա թե ինչի համար է դա պետք։ Այս ձվի հավասարումը տգեղ է, մեջը xy կա, որովհետև առանցքներն իրեն չեն սազում։</p>', do: 'Պտտիր առանցքները, մինչև xy-ով անդամն անհետանա։', ok: s => Math.abs(BASE.oval(s.q).B) < .02, after: () => '<p>Հիմա առանցքները ձվի սիմետրիայի առանցքներն են, և հավասարումից երևում է՝ ինչքան երկար է այն և ինչքան նեղ։ Այս հարմար ուղղությունները մատրիցի սեփական վեկտորներն են։</p>' },
+        { c: 2, t: '<p>Նույն հնարքն ամեն օր օգտագործում ես հեռախոսում։</p>', guess: ['Ի՞նչ է անում JPEG-ը, երբ նկարի ֆայլը փոքրացնում է։', ['Ջնջում է պիքսելների մի մասը', 'Փոխում է բազիսը և մոռանում մանր թվերը'], 1, 'Պիքսելների փոխարեն նկարը գրվում է ալիքներով։ Այդ լեզվով թվերի մեծ մասը գրեթե զրո է, և դրանք կարելի է չպահել. աչքը տարբերությունը չի նկատում։'] },
+    ],
+    ctl: { x: { k: 'slider', t: 'Վարդագույն սլաքի քայլեր', min: -3, max: 3, step: .5 }, y: { k: 'slider', t: 'Կապույտ սլաքի քայլեր', min: -3, max: 3, step: .5 } },
+    live: s => { const { f } = PLANE; if (s.view !== 'egg') return ''; const { A, B, C } = BASE.oval(s.q), b = Math.abs(B) < .005 ? '' : ` <b style="color:#c2281a">${B < 0 ? '-' : '+'} ${f(Math.abs(B))}xy</b>`; return `<p class="formula">${f(A)}x²${b} + ${f(C)}y² = 3</p>`; },
+    what: [
+        ['Ինչո՞ւ չի կարելի սլաքները նույն ուղղի վրա դնել։', 'Այդ դեպքում դրանցով միայն այդ ուղղի կետերին կհասնես, իսկ մնացածը թվեր չեն ունենա։ Բազիսը պետք է ամեն կետի համար ուղիղ մեկ զույգ թիվ տա։'],
+        ['Մատրիցն է՞լ է փոխվում բազիսի հետ։', 'Այո, նույն շարժումը նոր լեզվով գրվում է նոր թվերով՝ P⁻¹AP։ Եթե բազիսը կազմենք սեփական վեկտորներից, մատրիցը դառնում է անկյունագծային, մնացած թվերը զրո են։'],
+        ['Ինչպե՞ս է հեռախոսն իմանում, որ այն թեքել են։', 'Նրա առանցքները պտտվում են իր հետ, իսկ ձգողության սլաքը միշտ ներքև է նայում։ Սենսորը տալիս է այդ սլաքի թվերը հեռախոսի բազիսում, և դրանցից երևում է թեքությունը։'],
+    ],
+    near(s, x, y) { return s.view === 'egg' ? null : PLANE.hands.near.call(this, s, x, y); },
+    over(s, x, y) { if (!s.g) return false; if (s.view !== 'egg') return !!this.near(s, x, y); const r = Math.hypot(x - s.g.ox, y - s.g.oy); return r > 40 && r < s.g.U * 3.2; },
+    grab(s, x, y) { if (s.view !== 'egg') return PLANE.hands.grab.call(this, s, x, y); if (!this.over(s, x, y)) return null; const [a, b] = PLANE.un(s.g, x, y); return { k: 'q', by: s.q - Math.atan2(b, a) }; },   // the axes turn with the finger, wherever it took them
+    move(s, x, y, h) { if (h.k !== 'q') return PLANE.hands.move.call(this, s, x, y, h); const [a, b] = PLANE.un(s.g, x, y); this.turn(s, Math.atan2(b, a) + h.by); }, key(s, dx, dy, enter) { if (s.view === 'egg') { if (!enter) this.turn(s, Math.round((s.q + (dx || -dy) * Math.PI / 60) * 1e4) / 1e4); } else PLANE.hands.key.call(this, s, dx, dy, enter); },
+    turn(s, q) { s.q = q; const k = Math.round((q - Math.PI / 4) / (Math.PI / 2)) * Math.PI / 2 + Math.PI / 4; if (Math.abs(q - k) < .045) s.q = k; },
+    draw(c, W, H, s, t) {
+        const { path, disc, star, critter, face, C } = ART.pen, u = (t / 7) % 1; if (s.view === 'egg') {
+            const g = PLANE.set(s, W, H, { y: .5, u: 82, v: 62 }), at = v => PLANE.at(g, v), good = Math.abs(BASE.oval(s.q).B) < .02, turned = ([x, y]) => at([x * Math.cos(s.q) - y * Math.sin(s.q), x * Math.sin(s.q) + y * Math.cos(s.q)]); PLANE.paper(c, g, '#ece8ef'); for (let i = -9; i <= 9; i++) { path(c, [turned([i, -9]), turned([i, 9])], { w: 1.6, s: '#cdbbe6' }); path(c, [turned([-9, i]), turned([9, i])], { w: 1.6, s: '#cdbbe6' }); }
+            const r = [Math.sqrt(6), Math.sqrt(2)], h = Math.SQRT1_2; path(c, Array.from({ length: 73 }, (_, i) => { const q = i / 72 * TAU, X = r[0] * Math.cos(q), Y = r[1] * Math.sin(q); return at([(X - Y) * h, (X + Y) * h]); }), { f: good ? '#fff27a' : '#fff6cf', w: 7 }); c.save(); c.translate(g.ox, g.oy); c.rotate(-Math.PI / 4); face(c, g.U * .85, g.U * .62, g.U * .72, { u, look: { x: good ? 0 : .7 * Math.cos(t), y: good ? 0 : .7 * Math.sin(t) } }); c.restore();
+            for (const [v, col, name] of [[[2.85, 0], C.M, 'x'], [[0, 2.6], C.B, 'y']]) { const o = turned([0, 0]), e = turned(v), m = turned(v.map(q => -q)); path(c, [m, o], { w: 3, s: col }); ART.pen.arrow(c, ...o, ...e, { w: 11, h: 18 }); ART.pen.arrow(c, ...o, ...e, { w: 6, h: 18, s: col }); const l = turned([v[0] + (v[0] ? 0 : .28), v[1] + (v[1] ? 0 : .3)]); disc(c, ...l, 14, C.W, 0); ART.pen.text(c, name, ...l, 22, col); } PLANE.board(c, W, good ? 'xy չկա' : 'xy կա', good ? '#c4ebbf' : '#ffc2da'); return;
+        }
+        const g = PLANE.set(s, W, H, { u: 80, v: 59, y: s.free.includes('a') ? .6 : .74 }), at = v => PLANE.at(g, v), v = BASE.of(s.a, s.b, s.star), me = [0, 1].map(i => s.x * s.a[i] + s.y * s.b[i]); PLANE.paper(c, g); PLANE.net(c, g, s.a, s.b); PLANE.vec(c, g, s.b, C.B); PLANE.vec(c, g, s.a, C.M);
+        if (s.ask) { const mid = [s.x * s.a[0], s.x * s.a[1]]; if (s.x) PLANE.vec(c, g, mid, C.M, { w: 5 }); if (s.y) PLANE.vec(c, g, [s.y * s.b[0], s.y * s.b[1]], C.B, { from: mid, w: 5 }); const [x, y] = at(me); critter(c, 5, x, y, 22, C.G, { u, look: { x: Math.sign(s.star[0] - me[0]), y: -Math.sign(s.star[1] - me[1]) } }); }
+        else for (const k of s.free) if (k !== 'star') PLANE.knob(c, s, k, k === 'a' ? C.M : C.B); const [x, y] = at(s.star); star(c, x, y, 22 + 2 * Math.sin(t * 3)); if (s.free.includes('star')) disc(c, x, y + 1, 4, C.K, 0);
+        const done = s.ask && s.x === 2 && s.y === 1, tag = (y, name, str, col) => PLANE.board(c, W, `${name}՝ ${str}`, col, { y, size: 18 }); tag(12, 'մոխրագույնով', PLANE.pair(s.star), '#ece8ef'); tag(62, 'մանուշակագույնով', s.ask && !done ? '(?; ?)' : v ? PLANE.pair(v) : 'չկա', '#dccdf3');
+    },
+};
+
 // Ten Armenian towns, one round trip: the travelling salesman. Distances are straight lines in kilometres (checked against great circles: under 1 km off).
 const TRIP = (() => {
     const km = ([lon, lat]) => [(lon - 43.4) * 85.15, (41.35 - lat) * 111.1], P = ARMENIA.towns.map(([, lon, lat]) => km([lon, lat])), n = P.length, far = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]), D = (i, j) => far(P[i], P[j]);
@@ -932,7 +1029,7 @@ const spaced = b => String(b).replace(/\B(?=(\d{3})+$)/g, ' ');
 const lasting = s => { const y = s / 31557600; return s < 1e-3 ? 'մեկ ակնթարթից քիչ' : s < 1 ? `${num(s)} վայրկյան` : s < 120 ? `${Math.round(s)} վայրկյան` : s < 7200 ? `${Math.round(s / 60)} րոպե` : s < 172800 ? `${Math.round(s / 3600)} ժամ` : y < 1 ? `${Math.round(s / 86400)} օր` : y < 1e3 ? `${num(Math.round(y * 10) / 10)} տարի` : y < 1e6 ? `${num(Math.round(y / 1e3))} հազար տարի` : y < 1e9 ? `${num(Math.round(y / 1e5) / 10)} միլիոն տարի` : `${num(Math.round(y / 1e8) / 10)} միլիարդ տարի`; };
 const over5 = o => Math.round((TRIP.len(o) / TRIP.least - 1) * 1000) / 10, town = i => ARMENIA.towns[i][0];
 const LAB_CITIES = {
-    id: 'cities', t: 'Տասը քաղաք, մեկ ճանապարհ', d: 'Հայաստանի ամենակարճ շրջագայությունը և խնդիր, որը դեռ ոչ ոք արագ լուծել չի կարողանում։', l: 'su', min: 12, sections: ['discrete-graphs', 'numerical-optimization'], re: /գրաֆ|graph|դիսկրետ|algorithm|ալգորիթմ/,
+    id: 'cities', g: 'discrete', videos: [['Շրջիկ վաճառականի խնդիրը', 'GiDsjIBOVoA', 'en', 'Reducible']], t: 'Տասը քաղաք, մեկ ճանապարհ', d: 'Հայաստանի ամենակարճ շրջագայությունը և խնդիր, որը դեռ ոչ ոք արագ լուծել չի կարողանում։', l: 'su', min: 12, sections: ['discrete-graphs', 'numerical-optimization'], re: /գրաֆ|graph|դիսկրետ|algorithm|ալգորիթմ/,
     see: 'Հայաստանի քարտեզ՝ տասը քաղաքով։ Սլաքներով ընտրիր քաղաքը, Enter-ով ավելացրու այն ճանապարհին',
     chapters: [['Քո ճանապարհը', s => Object.assign(s, { view: 'build', o: [0], closed: false, best: false })], ['Ագահ կանոն', s => Object.assign(s, { view: 'greedy', o: TRIP.greedy(0), shown: 0, run: false, tries: {} })], ['Իսկ բոլորը ստուգե՞նք', s => Object.assign(s, { view: 'count', k: 10 })], ['Քանդիր հանգույցը', s => Object.assign(s, { view: 'knots', o: [0, 2, 1, 7, 5, 8, 3, 4, 9, 6], best: false })], ['Մեծ աշխարհում', s => Object.assign(s, { view: 'world', w: null, run: false })]],
     start: () => ({ view: 'build', o: [0], closed: false, tries: {}, k: 10, at: 0 }),
@@ -997,6 +1094,89 @@ const LAB_CITIES = {
     },
 };
 
+// The determinant as the number of times an area grows, shown on the map of Armenia
+const LAND = (() => { const q = ([lon, lat]) => [(lon - 45.05) * .765 * .82, (lat - 40.07) * .82]; return { border: ARMENIA.border.map(q), sevan: ARMENIA.sevan.map(q), km: 29743, big: n => String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, ' ') }; })();
+const LAB_DET = {
+    ...PLANE.hands, id: 'det', g: 'linear', t: 'Քանի՞ անգամ մեծացավ Հայաստանը', d: 'Որոշիչը՝ մեկ թիվ, որն ասում է, թե ինչ եղավ մակերեսի հետ։', l: 'u', min: 5, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|մատրից/,
+    videos: [['Որոշիչը', 'Ip3X9LOh2dk', 'en', '3Blue1Brown']],
+    see: 'Վանդակավոր հարթություն՝ երկու շարժվող սլաքով և Հայաստանի քարտեզով, որը ձգվում է սլաքների հետ։ Սլաքների ստեղներով շարժիր ընտրված սլաքը, Enter-ով անցիր մյուսին',
+    chapters: [['Մեկ վանդակ', s => Object.assign(s, { a: [1, 0], b: [0, 1], land: false, free: ['a', 'b'] })], ['Ամբողջ երկիրը', s => Object.assign(s, { a: [1, 0], b: [0, 1], land: true, free: ['a', 'b'] })], ['Մինուս և զրո', s => Object.assign(s, { a: [1, 0], b: [0, 1], land: true, free: ['a', 'b'] })]],
+    start: () => ({ a: [1, 0], b: [0, 1], land: false, free: ['a', 'b'], pick: 'a' }),
+    steps: [
+        { c: 0, t: '<p>Երկու սլաքի արանքում նստած է մի քառակուսի։ Նրա մակերեսը 1 է։ Երբ սլաքները շարժվում են, այն դառնում է զուգահեռագիծ։</p>', do: 'Ստացիր 3 մակերես։', ok: s => Math.abs(PLANE.det(s.a, s.b) - 3) < .04, after: () => '<p>Այս թիվը կոչվում է մատրիցի <b>որոշիչ</b>։ Այն ասում է, թե քանի անգամ է մեծացել մակերեսը։</p>' },
+        { c: 0, t: '<p>Չափել պետք չէ, որոշիչը հաշվում են սլաքների թվերով. բազմապատկում ենք խաչաձև և հանում։ Ներքևում երևում է, թե ինչպես։</p>', do: 'Վարդագույնը թող (1; 0), կապույտի ծայրը տար (2; 1)։', ok: s => PLANE.is(s.a, [1, 0]) && PLANE.is(s.b, [2, 1]), set: s => Object.assign(s, { a: [1, 0], b: [0, 1] }), after: () => '<p>Քառակուսին շատ թեքվեց, բայց հիմքն ու բարձրությունը մնացին նույնը, ուստի մակերեսը նորից 1 է։</p>' },
+        { c: 1, t: '<p>Քառակուսու փոխարեն դնենք Հայաստանը՝ 29 743 կմ²։ Պատկերացրու, որ սլաքների շարժումից վանդակը մեծացել է 2 անգամ։</p>', guess: ['Իսկ Հայաստա՞նը քանի անգամ կմեծանա։', ['Կախված է երկրի ձևից', '2 անգամ', '4 անգամ'], 1, 'Ցանկացած պատկեր կարելի է լցնել մանր քառակուսիներով։ Դրանցից ամեն մեկը մեծանում է նույն 2 անգամ, ուրեմն ամբողջն էլ։'] },
+        { c: 1, t: '<p>Ստուգենք։</p>', do: 'Մեծացրու Հայաստանը 2 անգամ՝ ինչ ձևով ուզում ես։', ok: s => Math.abs(Math.abs(PLANE.det(s.a, s.b)) - 2) < .03, after: () => '<p>59 486 կմ². սա արդեն Խորվաթիայից մի քիչ մեծ է։ Ձևը կարող է շատ տարբեր լինել, մակերեսը՝ ոչ։</p>' },
+        { c: 1, t: '<p>Հիմա այնպես, որ ձևը փոխվի, իսկ մակերեսը մնա։</p>', do: 'Վարդագույնը ձգիր մինչև (2; 0), կապույտը սեղմիր մինչև (0; 0,5)։', ok: s => PLANE.is(s.a, [2, 0]) && PLANE.is(s.b, [0, .5]), set: s => Object.assign(s, { a: [1, 0], b: [0, 1] }), after: () => '<p>Երկիրը դժվար է ճանաչել, բայց մակերեսը նույն 29 743 կմ²-ն է. 2 · 0,5 = 1։</p>' },
+        { c: 2, t: '<p>Որոշիչը կարող է նաև բացասական լինել։</p>', do: 'Վարդագույնը տար (-1; 0) կետ։', ok: s => PLANE.is(s.a, [-1, 0]) && PLANE.is(s.b, [0, 1]), after: () => '<p>Քարտեզը շրջվեց, կարծես թղթին հակառակ կողմից ես նայում. Սյունիքը հիմա ձախ կողմում է։ Մակերեսը նույնն է, իսկ որոշիչը՝ -1։ Մինուսը հենց շրջվելու նշանն է։</p>' },
+        { c: 2, t: '<p>Մնաց մի թիվ՝ զրոն։</p>', do: 'Ճզմիր Հայաստանը մեկ ուղղի վրա, բայց ոչ մի սլաք մի զրոյացրու։', ok: s => Math.abs(PLANE.det(s.a, s.b)) < .01 && PLANE.long(s.a) > .4 && PLANE.long(s.b) > .4, after: () => '<p>Տարբեր քաղաքներ ընկան նույն կետը, և քարտեզը հետ բացել այլևս չի լինի։ Դրա համար էլ 0 որոշիչով մատրիցը <b>հակադարձ չունի</b>։</p>' },
+        { c: 2, t: '<p>Մի շարժումը մակերեսը մեծացնում է 2 անգամ, մյուսը՝ 3 անգամ։</p>', set: s => Object.assign(s, { a: [1, 0], b: [0, 1] }), guess: ['Քանի՞ անգամ կմեծանա մակերեսը, եթե դրանք անենք իրար հետևից։', ['5', '6', 'Կախված է կարգից'], 1, 'Նախ մեծանում է 2 անգամ, հետո դա՝ ևս 3 անգամ. 2 · 3 = 6, ինչ կարգով էլ անես։ Գրում են այսպես՝ det(AB) = det A · det B։'] },
+    ],
+    live: s => { const { f, ink } = PLANE, [p, q] = s.a, [r, u] = s.b, m = v => v < 0 ? `(${f(v)})` : f(v); return `<p class="formula">${ink('a', f(p))} · ${ink('b', m(u))} - ${ink('a', m(q))} · ${ink('b', m(r))} = ${f(PLANE.det(s.a, s.b))}</p>`; },
+    what: [
+        ['Իսկ տարածության մե՞ջ։', 'Այնտեղ երեք սլաք կա, և որոշիչն ասում է, թե քանի անգամ է մեծանում ծավալը։'],
+        ['Ո՞ր շարժումների որոշիչն է 1։', 'Բոլոր պտույտների։ Նաև այն շարժումների, որոնք պատկերը թեքում են, իսկ հիմքը թողնում տեղում։ Դրանք մակերեսը չեն փոխում։'],
+        ['Որտե՞ղ է որոշիչը պետք անալիզում։', 'Երբ ինտեգրալում փոփոխականները փոխում են, մանր վանդակների մակերեսները փոխվում են։ Թիվը, որն ամեն կետում ուղղում է դա, որոշիչ է։'],
+    ],
+    draw(c, W, H, s, t) {
+        const { path, critter, C } = ART.pen, g = PLANE.set(s, W, H, { x: .47, y: s.land ? .56 : .62, v: 62 }), { a, b } = s, to = (x, y) => PLANE.at(g, [x * a[0] + y * b[0], x * a[1] + y * b[1]]), d = PLANE.det(a, b), face = Math.abs(d) < .01 ? C.O : d > 0 ? '#c4ebbf' : '#ffc2da';
+        PLANE.paper(c, g); PLANE.net(c, g, a, b);
+        if (s.land) { c.setLineDash([7, 7]); path(c, LAND.border.map(p => PLANE.at(g, p)), { w: 3, s: '#8b8291', close: true }); c.setLineDash([]); path(c, LAND.border.map(p => to(...p)), { f: face, w: 5 }); path(c, LAND.sevan.map(p => to(...p)), { f: C.S, w: 2.5 }); }
+        else path(c, [to(0, 0), to(1, 0), to(1, 1), to(0, 1)], { f: face, w: 4 });
+        c.save(); c.transform(a[0], -a[1], -b[0], b[1], g.ox, g.oy); s.land ? critter(c, 3, 0, 5, g.U * .2, C.Y, { u: (t / 7) % 1 }) : critter(c, 4, g.U * .5, 0, g.U * .43, C.Y, { u: (t / 7) % 1, look: { x: .5, y: -.4 } }); c.restore();
+        PLANE.vec(c, g, b, C.B); PLANE.vec(c, g, a, C.M); PLANE.knob(c, s, 'b', C.B); PLANE.knob(c, s, 'a', C.M); PLANE.table(c, a, b);
+        if (s.land) { PLANE.board(c, W, `${LAND.big(Math.abs(d) * LAND.km)} կմ²`, face); PLANE.board(c, W, `× ${PLANE.f(d)}`, C.W, { y: 68 }); } else PLANE.board(c, W, `որոշիչը՝ ${PLANE.f(d)}`, face);
+    },
+};
+
+// Eigenvectors: directions a matrix does not turn. Found by hand, then by applying the matrix again and again, then with the rabbits of Fibonacci
+const EIG = {
+    A: [[2, 1], [1, 2]], lines: [Math.PI / 4, 3 * Math.PI / 4],   // the matrix (2 1; 1 2) keeps these two directions and stretches them 3 and 1 times
+    turn: q => { const c = Math.cos(q), s = Math.sin(q), w = Math.atan2(c + 2 * s, 2 * c + s); let d = w - q; while (d > Math.PI) d -= TAU; while (d < -Math.PI) d += TAU; return q + d; },
+    ring: () => Array.from({ length: 24 }, (_, i) => i * TAU / 24), next: ([big, small]) => [big + small, big],
+};
+const LAB_EIGEN = {
+    id: 'eigen', g: 'linear', t: 'Համառ սլաքներ և ճագարներ', d: 'Սեփական վեկտորներ. ուղղություններ, որոնք մատրիցը չի կարողանում շրջել։', l: 'u', min: 5, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|մատրից/,
+    videos: [['Սեփական վեկտորներ և սեփական արժեքներ', 'PFDu9oVAE-g', 'en', '3Blue1Brown'], ['Սեփական արժեքները հաշվելու արագ ձև', 'e50Bj7jn9IQ', 'en', '3Blue1Brown']],
+    see: 'Սպիտակ սլաք, որը կարելի է պտտել, և նարնջագույն սլաք, որը ցույց է տալիս, թե մատրիցն ինչ է դարձնում նրան։ Սլաքների ստեղներով պտտիր սպիտակը',
+    chapters: [['Ո՞վ չի շրջվում', s => Object.assign(s, { view: 'one', q: .15, found: [] })], ['Նորից ու նորից', s => Object.assign(s, { view: 'ring', qs: EIG.ring(), was: EIG.ring(), n: 0, k: 1 })], ['Ճագարներ', s => Object.assign(s, { view: 'farm', r: [0, 1], n: 0, k: 1 })]],
+    start: () => ({ view: 'one', q: .15, found: [], qs: EIG.ring(), was: EIG.ring(), n: 0, k: 1, r: [0, 1], last: 0 }),
+    steps: [
+        { c: 0, t: '<p>Սպիտակ սլաքը v-ն է, նարնջագույնը՝ այն, ինչ մատրիցը դարձնում է նրան։ Սովորաբար դրանք տարբեր կողմեր են նայում։</p>', do: 'Պտտիր սպիտակ սլաքը և գտիր ուղղություն, որտեղ երկուսը նույն ուղղի վրա են։', ok: s => s.found.length > 0, after: s => `<p>Այս ուղղությամբ մատրիցը սլաքը չի շրջում, միայն ${s.found[0] ? 'թողնում է նույն երկարության՝ 1 անգամ' : 'ձգում է այն՝ 3 անգամ'}։</p>` },
+        { c: 0, t: '<p>Այսպիսի ուղղություն ևս մեկը կա։</p>', do: 'Գտիր երկրորդը։', ok: s => s.found.length > 1, set: s => { if (!s.found.length) { s.found = [0]; s.q = EIG.lines[0]; } }, after: () => '<p>Սրանք մատրիցի <b>սեփական վեկտորներն</b> են, իսկ 3-ը և 1-ը՝ <b>սեփական արժեքները</b>։</p>' },
+        { c: 1, t: '<p>Մատրիցը նույնն է, իսկ սլաքները՝ 24։ Ամեն սեղմումով մատրիցը կիրառվում է բոլորի վրա։ Երկարությունները հետո հավասարեցնում ենք, որ էկրանից դուրս չգան։</p>', do: 'Կիրառիր մատրիցն այնքան, մինչև գրեթե բոլորը նույն ուղղի վրա լինեն։', ok: s => s.n > 4 && s.k >= 1, ctl: ['again'], after: () => '<p>Ամեն անգամ ուժեղ ուղղությունը ձգվում է 3 անգամ, թույլը՝ 1 անգամ, և ուժեղը հաղթում է։ Տեղից չշարժվեց միայն երկու սլաք. դրանք սկզբից հենց թույլ ուղղության վրա էին։</p><p>Այսպես էր Google-ի առաջին որոնիչը գնահատում էջերը. հղումների հսկա մատրիցը կիրառում էր նորից ու նորից։</p>' },
+        { c: 2, t: '<p>Ֆիբոնաչիի խնդիրը, 1202 թվական։ Մեծ ճագարների ամեն զույգն ամիսը մեկ փոքր զույգ է ունենում, իսկ փոքրերը մեկ ամսում մեծանում են։ Սկսում ենք մեկ փոքր զույգից։</p><p>Սլաքն աջ գնում է ըստ մեծերի, վերև՝ ըստ փոքրերի։</p>', do: 'Անցկացրու 8 ամիս։', ok: s => s.n > 7, ctl: ['month'], after: s => `<p>${s.r[0]} մեծ և ${s.r[1]} փոքր զույգ։ Սլաքն այլևս գրեթե չի շրջվում. հասել է մատրիցի համառ ուղղությանը, և ճագարներն ամեն ամիս շատանում են մոտ 1,618 անգամ։ Այդ թիվը սեփական արժեքն է։ Այն ունի նաև իր անունը՝ ոսկե հատում։</p>` },
+        { c: 2, t: '<p>Իսկ եթե սկիզբն ուրի՞շ լիներ։ Ասենք՝ 1 մեծ և 5 փոքր զույգ։</p>', guess: ['Ո՞ւր կգնար մեծերի և փոքրերի հարաբերությունը։', ['Ուրիշ թվի', 'Նույն 1,618-ին'], 1, 'Սկիզբը մոռացվում է. 6 և 1, 7 և 6, 13 և 7, 20 և 13, 33 և 20, 53 և 33 (արդեն 1,61)։ Ուղղությունը մատրիցինն է, ոչ թե ճագարներինը։'] },
+    ],
+    ctl: { again: { k: 'btn', t: 'Կիրառել մատրիցը', on: s => { if (s.k < 1) return; s.was = s.qs; s.qs = s.qs.map(EIG.turn); s.n++; s.k = 0; } }, month: { k: 'btn', t: 'Մեկ ամիս անց', on: s => { if (s.k < 1 || s.n > 7) return; s.old = s.r; s.r = EIG.next(s.r); s.n++; s.k = 0; } } },
+    live: s => s.view === 'farm' ? `<p class="formula">${s.n}-րդ ամիս. ${s.r[0]} մեծ, ${s.r[1]} փոքր${s.r[1] && s.r[0] ? `<br>${s.r[0]} : ${s.r[1]} = ${String(Math.round(s.r[0] / s.r[1] * 1000) / 1000).replace('.', ',')}` : ''}</p>` : '',
+    what: [
+        ['Պտույտը սեփական ուղղություն ունի՞։', '90°-ով պտույտն իրական ուղղություն չունի. ոչ մի սլաք չի մնում իր ուղղի վրա։ Բայց եթե թույլ տանք կոմպլեքս թվեր, սեփական արժեքներ կգտնվեն՝ i և -i։'],
+        ['Սեփական վեկտորները միշտ ուղղահայա՞ց են իրար։', 'Ոչ, միայն եթե մատրիցը սիմետրիկ է, ինչպես այստեղ։ Օրինակ՝ (2 1; 0 1) մատրիցի համար դրանք (1; 0)-ն և (-1; 1)-ն են, և անկյունը 135° է։'],
+        ['Ինչի՞ համար են պետք, բացի ճագարներից։', 'Սեփական ուղղություններով բարդ մատրիցը դառնում է մեկ-մեկ թիվ։ Այդ լեզվով են հաշվում կամուրջների տատանումները, ատոմների էներգիաները և տվյալների գլխավոր ուղղությունները։'],
+    ],
+    grab(s, x, y) { return this.over(s, x, y) ? { k: 'v' } : null; }, over: (s, x, y) => s.view === 'one' && s.g && Math.hypot(x - s.g.ox, y - s.g.oy) < s.g.U * 3, move(s, x, y) { const [a, b] = PLANE.un(s.g, x, y); this.set(s, Math.atan2(b, a)); }, key(s, dx, dy) { if (s.view === 'one') this.set(s, s.q - (dx || dy) * .06); },
+    set(s, q) { s.q = q; const k = EIG.lines.findIndex(l => Math.abs(Math.sin(q - l)) < .035); if (k >= 0) { s.q = EIG.lines[k] + (Math.cos(q - EIG.lines[k]) < 0 ? Math.PI : 0); if (!s.found.includes(k)) s.found.push(k); } },
+    draw(c, W, H, s, t) {
+        const dt = Math.min(.1, Math.max(0, t - (s.last || t))); s.last = t; if (s.k < 1) s.k = calm.matches ? 1 : Math.min(1, s.k + dt / .7); if (s.view === 'farm') return this.farm(c, W, H, s, t);
+        const { path, disc, text, critter, arrow, C } = ART.pen, g = PLANE.set(s, W, H, { y: W < 500 ? .57 : .52, v: 62 }), at = v => PLANE.at(g, v), ray = (q, r) => at([r * Math.cos(q), r * Math.sin(q)]), band = (k, w) => path(c, [ray(EIG.lines[k], -9), ray(EIG.lines[k], 9)], { w, s: C.Y }); PLANE.paper(c, g); PLANE.table(c, ...EIG.A);
+        if (s.view === 'one') {
+            const v = [.92 * Math.cos(s.q), .92 * Math.sin(s.q)], w = [2 * v[0] + v[1], v[0] + 2 * v[1]], hit = EIG.lines.findIndex(l => Math.abs(Math.sin(s.q - l)) < .002); s.found.forEach(k => band(k, 12)); PLANE.vec(c, g, w, C.O, { w: 8 }); PLANE.vec(c, g, v, C.W, { w: 6 }); disc(c, ...at(v), 10, C.W, 4);
+            const name = (str, q, k) => { const m = PLANE.long(q); text(c, str, ...at([q[0] + q[0] / m * k - q[1] / m * .3, q[1] + q[1] / m * k + q[0] / m * .3]), 22); }; name('v', v, .1); name('Av', w, .25); if (hit >= 0) PLANE.board(c, W, `× ${hit ? 1 : 3}`, C.Y, { size: 26 }); return;
+        }
+        if (s.n > 3) band(0, 16); const p = ease(s.k), R = 2.45; s.qs.forEach((q, i) => { const a = lerp(s.was[i], q, p), col = [C.M, C.B, C.G, C.O, C.R, C.S][i % 6]; arrow(c, ...ray(a, .55), ...ray(a, R), { w: 8, h: 15 }); arrow(c, ...ray(a, .55), ...ray(a, R), { w: 4, s: col, h: 15 }); });
+        critter(c, 0, g.ox, g.oy + 30, 30, C.S, { u: (t / 7) % 1, legs: false, look: { x: .8 * Math.cos(s.qs[1]), y: -.8 * Math.sin(s.qs[1]) } }); PLANE.board(c, W, `${s.n} անգամ`, s.n > 4 ? '#c4ebbf' : C.W);
+    },
+    // pairs of rabbits on the left, their numbers as an arrow on the right (on a phone below)
+    farm(c, W, H, s, t) {
+        const { path, disc, text, C } = ART.pen, small = W < 500, [big, few] = s.r, all = big + few, cols = small ? 10 : 7, cell = small ? 42 : 60, x0 = small ? 10 : 14, y0 = small ? 16 : 34; c.fillStyle = '#d7f0cf'; c.fillRect(0, 0, W, H); path(c, small ? [[0, 214], [W, 214], [W, H], [0, H]] : [[444, 0], [W, 0], [W, H], [444, H]], { f: '#fff', w: 5 });
+        const rabbit = (x, y, r, col, i) => { const hop = Math.max(0, Math.sin(t * 3 + i * 1.7)) ** 6 * 5, Y = y - hop; for (const d of [-1, 1]) { c.save(); c.translate(x + d * r * .42, Y - r * .7); c.rotate(d * (.14 + .06 * Math.sin(t * 2 + i))); c.beginPath(); c.ellipse(0, -r * .62, r * .24, r * .72, 0, 0, TAU); c.fillStyle = col; c.fill(); c.lineWidth = Math.max(2, r * .15); c.strokeStyle = C.K; c.stroke(); c.restore(); } disc(c, x, Y, r, col, Math.max(2, r * .15)); for (const d of [-1, 1]) disc(c, x + d * r * .36, Y - r * .12, Math.max(1.4, r * .13), C.K, 0); disc(c, x, Y + r * .22, Math.max(1.3, r * .12), C.M, 0); path(c, [[x - r * .2, Y + r * .5], [x, Y + r * .4], [x + r * .2, Y + r * .5]], { w: Math.max(1.4, r * .1), close: false }); };
+        for (let i = 0; i < all; i++) { const young = i >= big, grown = ease(s.k), r = (small ? 13 : 19) * (young ? .66 * grown : i >= big - (s.old?.[1] || 0) && s.k < 1 ? .66 + .34 * grown : 1); if (r > 1) rabbit(x0 + (i % cols + .5) * cell, y0 + (Math.floor(i / cols) + .62) * (small ? 48 : 76) + (young ? 5 : 0), r, young ? C.P : C.W, i); }
+        const ox = small ? 120 : 474, oy = small ? H - 26 : H - 60, L = small ? 170 : 205, gold = Math.atan2(1, 1.618034), dir = ([p, q]) => Math.atan2(q, p), a = lerp(dir(s.old || s.r), dir(s.r), ease(s.k)), end = [ox + L * Math.cos(a), oy - L * Math.sin(a)]; path(c, [[ox, oy - (small ? 182 : 330)], [ox, oy], [ox + (small ? 290 : 232), oy]], { w: 3, close: false }); c.setLineDash([8, 8]); path(c, [[ox, oy], [ox + (L + 26) * Math.cos(gold), oy - (L + 26) * Math.sin(gold)]], { w: 5, s: '#e0a800' }); c.setLineDash([]);
+        ART.pen.arrow(c, ox, oy, ...end, { w: 12, h: 20 }); ART.pen.arrow(c, ox, oy, ...end, { w: 7, h: 20, s: C.M }); text(c, 'մեծեր', ox + (small ? 250 : 190), oy + (small ? 14 : 22), 17); text(c, 'փոքրեր', ox + (small ? -52 : 52), oy - (small ? 172 : 316), 17);
+    },
+};
+
 // Any closed line is a sum of turning circles (a discrete Fourier transform of 256 points). Waves first, then a drawing, then fewer circles, then noise.
 const EPI = (() => {
     const N = 256;
@@ -1010,7 +1190,7 @@ const EPI = (() => {
     return { N, even, split, at, miss, ready };
 })();
 const LAB_FOURIER = {
-    id: 'fourier', t: 'Նկարիր շրջանագծերով', d: 'Քո նկարը կարելի է կրկնել միայն պտտվող շրջանագծերով։ Ֆուրիեի վերլուծություն։', l: 'su', min: 12, sections: ['analysis-fourier', 'analysis-functional'], re: /ֆուրիե|fourier|կոմպլեքս|complex/,
+    id: 'fourier', g: 'analysis', videos: [['Ֆուրիեի շարքեր. ջերմությունից մինչև նկարներ', 'r6sGWTCMz2k', 'en', '3Blue1Brown'], ['Ֆուրիեի ձևափոխությունը', 'spUNpyF58BY', 'en', '3Blue1Brown']], t: 'Նկարիր շրջանագծերով', d: 'Քո նկարը կարելի է կրկնել միայն պտտվող շրջանագծերով։ Ֆուրիեի վերլուծություն։', l: 'su', min: 12, sections: ['analysis-fourier', 'analysis-functional'], re: /ֆուրիե|fourier|կոմպլեքս|complex/,
     see: 'Պտտվող շրջանագծեր, որոնք գծում են ալիք կամ նկար։ Նկարելու համար պետք է մկնիկ կամ մատ. ստեղնաշարով ընտրիր պատրաստի նկարներից մեկը',
     chapters: [['Շրջանագիծ և ալիք', s => Object.assign(s, { view: 'wave', c: [[1, 80]] })], ['Շրջանագիծ շրջանագծի վրա', s => Object.assign(s, { view: 'wave', c: [[1, 70], [3, 30]] })], ['Քո նկարը', s => Object.assign(s, { view: 'draw', count: 80 })], ['Քանի՞սն է պետք', s => { s.view = 'count'; s.count = 2; if (!s.f) s.load('ararat'); }], ['Մաքրել աղմուկը', s => Object.assign(s, { view: 'noise', low: 100 })]],
     start() { const s = { view: 'wave', c: [[1, 80]], count: 80, low: 100, f: null, pen: null, name: '' }; s.load = n => { s.name = n; s.pts = EPI.even(EPI.ready[n].map(([x, y]) => [x, y])); s.f = EPI.split(s.pts); s.trail = []; }; return s; },
@@ -1059,15 +1239,15 @@ const LAB_FOURIER = {
     },
 };
 
-// What a matrix does to the plane: two arrows decide everything; area, collapse, directions that stay, order.
-const MAT = { det: s => s.a[0] * s.b[1] - s.a[1] * s.b[0], is: (s, a, b) => [0, 1].every(i => Math.abs(s.a[i] - a[i]) < .01 && Math.abs(s.b[i] - b[i]) < .01), snap: v => Math.abs(v - Math.round(v * 2) / 2) < .13 ? Math.round(v * 2) / 2 : v,
-    lines: [Math.PI / 4, 3 * Math.PI / 4] };   // the matrix (2 1; 1 2) keeps these two directions and stretches them 3 and 1 times
+// What a matrix does to the plane: two arrows decide everything, and the order of two movements matters. Area is in lab-det.js, directions that stay in lab-eigen.js
+const MAT = { is: (s, a, b) => [0, 1].every(i => Math.abs(s.a[i] - a[i]) < .01 && Math.abs(s.b[i] - b[i]) < .01), snap: v => Math.abs(v - Math.round(v * 2) / 2) < .13 ? Math.round(v * 2) / 2 : v };
 const goal = (a, b) => s => Object.assign(s, { view: 'free', a: [1, 0], b: [0, 1], goal: [a, b] });
 const LAB_MATRIX = {
-    id: 'matrix', t: 'Ի՞նչ է անում մատրիցը', d: 'Չորս թիվ, որոնք շարժում են ամբողջ հարթությունը։', l: 'u', min: 12, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|մատրից/,
+    id: 'matrix', g: 'linear', t: 'Ի՞նչ է անում մատրիցը', d: 'Չորս թիվ, որոնք շարժում են ամբողջ հարթությունը։', l: 'u', min: 6, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|մատրից/,
+    videos: [['Գծային ձևափոխություններ և մատրիցներ', 'kYB8IZa5AuE', 'en', '3Blue1Brown'], ['Մատրիցների բազմապատկումը՝ շարժում շարժումից հետո', 'XkY2DOUCWMU', 'en', '3Blue1Brown']],
     see: 'Վանդակավոր հարթություն՝ երկու շարժվող սլաքով։ Սլաքների ստեղներով շարժիր ընտրված սլաքը, Enter-ով անցիր մյուսին',
-    chapters: [['Երկու սլաք', s => Object.assign(s, { view: 'free', a: [1, 0], b: [0, 1], goal: null })], ['Սարքիր ինքդ', null], ['Մակերեսը', s => Object.assign(s, { view: 'area', a: [1, 0], b: [0, 1], goal: null })], ['Համառ ուղղություններ', s => Object.assign(s, { view: 'eig', a: [2, 1], b: [1, 2], q: .15, found: [], goal: null })], ['Կարգը կարևոր է', s => Object.assign(s, { view: 'order', p: 0, run: false, goal: null })]],
-    start: () => ({ view: 'free', a: [1, 0], b: [0, 1], goal: null, q: .15, found: [], p: 0, pick: 'a' }),
+    chapters: [['Երկու սլաք', s => Object.assign(s, { view: 'free', a: [1, 0], b: [0, 1], goal: null })], ['Սարքիր ինքդ', null], ['Կարգը կարևոր է', s => Object.assign(s, { view: 'order', p: 0, run: false, goal: null })]],
+    start: () => ({ view: 'free', a: [1, 0], b: [0, 1], goal: null, p: 0, pick: 'a' }),
     steps: [
         { c: 0, t: '<p>Սա հարթությունն է՝ վանդակներով, և վրան նստած է մի քառակուսի։ Երկու սլաք կա. վարդագույնը գնում է մեկ քայլ աջ, կապույտը՝ մեկ քայլ վերև։</p>', do: 'Քաշիր վարդագույն սլաքի ծայրը և տե՛ս, թե ինչ է լինում մնացածի հետ։', ok: s => Math.hypot(s.a[0] - 1, s.a[1]) > .7, after: () => '<p>Ամբողջ հարթությունը գնում է սլաքի հետևից։ Ուղիղները մնում են ուղիղ, զուգահեռները՝ զուգահեռ։ Այսպիսի շարժումը կոչվում է գծային ձևափոխություն։</p>' },
         { c: 0, t: '<p>Հիմա երկուսը միասին։</p>', do: 'Վարդագույնը տար (2; 1) կետ, կապույտը՝ (-1; 1)։', ok: s => MAT.is(s, [2, 1], [-1, 1]), after: () => '<p>Երկու սլաքը որոշեցին, թե ուր է գնում ամեն կետը։ Օրինակ՝ (1; 1) կետը գնաց այնտեղ, ուր տանում են երկու սլաքը միասին՝ (1; 2)։</p>' },
@@ -1075,43 +1255,31 @@ const LAB_MATRIX = {
         { c: 1, t: '<p>Կետագծով նկարված է, թե որտեղ պետք է հայտնվի քառակուսին։ Գտիր մատրիցը։</p>', do: 'Պտտիր քառակուսին 90°-ով ժամսլաքին հակառակ։', ok: s => MAT.is(s, [0, 1], [-1, 0]), set: goal([0, 1], [-1, 0]), after: () => '<p>Պտույտը չորս թիվ է. 0, 1, -1, 0։ Համակարգչային խաղերում կերպարներն այսպես են պտտվում։</p>' },
         { c: 1, t: '<p>Հաջորդը՝ հայելի։</p>', do: 'Փոխիր ձախն ու աջը, իսկ վերևն ու ներքևը թող մնան իրենց տեղում։', ok: s => MAT.is(s, [-1, 0], [0, 1]), set: goal([-1, 0], [0, 1]), after: () => '<p>Միայն վարդագույն սլաքը շրջվեց։</p>' },
         { c: 1, t: '<p>Եվ վերջինը։ Քառակուսու ներքևը մնում է տեղում, իսկ վերևը սահում է աջ։</p>', do: 'Թեքիր քառակուսին՝ վերևը տանելով մեկ քայլ աջ։', ok: s => MAT.is(s, [1, 0], [1, 1]), set: goal([1, 0], [1, 1]), after: () => '<p>Այսպես ուղիղ տառից ստացվում է շեղատառ։</p>' },
-        { c: 2, t: '<p>Սկզբում քառակուսու տակի վանդակի մակերեսը 1 է։ Երբ սլաքները շարժվում են, այն դառնում է զուգահեռագիծ։ Նրա մակերեսը կոչվում է մատրիցի <b>որոշիչ</b>։</p>', do: 'Ստացիր 3 մակերես։', ok: s => Math.abs(MAT.det(s) - 3) < .04, set: s => { s.a = [1, 0]; s.b = [0, 1]; }, after: () => '<p>Եվ ոչ միայն այս վանդակը. հարթության վրա ամեն պատկերի մակերես մեծացավ նույն 3 անգամ։</p>' },
-        { c: 2, t: '<p>Որոշիչը կարող է նաև բացասական լինել։</p>', do: 'Շարժիր սլաքներն այնպես, որ որոշիչը դառնա -1 կամ ավելի փոքր։', ok: s => MAT.det(s) <= -.99, after: () => '<p>Սլաքները տեղերով փոխվեցին, և հարթությունը շրջվեց, ինչպես թուղթը՝ մյուս երեսի վրա։ Մինուսը հենց դա է ասում։</p>' },
-        { c: 2, t: '<p>Հիմա հարթությունը ճզմենք։</p>', do: 'Ստացիր 0 որոշիչ, բայց սլաքներից ոչ մեկը մի զրոյացրու։', ok: s => Math.abs(MAT.det(s)) < .01 && Math.hypot(...s.a) > .4 && Math.hypot(...s.b) > .4, after: () => '<p>Ամբողջ հարթությունը փլվեց մեկ ուղղի վրա։ Տարբեր կետեր ընկան նույն տեղը, և այլևս հնարավոր չէ իմանալ, թե որն էր որը։ Դրա համար էլ 0 որոշիչով մատրիցը <b>հակադարձ չունի</b>։</p>' },
-        { c: 3, t: '<p>Վերցրինք մի մատրից և այլևս չենք փոխում։ Սպիտակ սլաքը v-ն է, նարնջագույնը՝ այն, ինչ մատրիցը դարձնում է v-ից։ Սովորաբար դրանք տարբեր կողմեր են նայում։</p>', do: 'Պտտիր սպիտակ սլաքը և գտիր այն ուղղությունը, որտեղ երկուսը նույն ուղղի վրա են։', ok: s => s.found.length >= 1, after: s => `<p>Այս ուղղությամբ մատրիցը չի պտտում։ Այն միայն ${s.found[0] ? 'թողնում է սլաքը նույն երկարության՝ 1 անգամ' : 'ձգում է սլաքը՝ 3 անգամ'}։</p>` },
-        { c: 3, t: '<p>Այդպիսի ուղղություն ևս մեկը կա։</p>', do: 'Գտիր երկրորդը։', ok: s => s.found.length === 2, set: s => { if (!s.found.length) { s.found = [0]; s.q = MAT.lines[0]; } }, after: () => '<p>Սրանք մատրիցի <b>սեփական վեկտորներն</b> են, իսկ 3-ը և 1-ը՝ <b>սեփական արժեքները</b>։ Google-ի առաջին որոնիչն էջերը դասավորում էր հենց այսպես. կազմում էր հղումների հսկա մատրից և փնտրում նրա սեփական վեկտորը։</p>' },
-        { c: 4, t: '<p>Երկու շարժում ունենք. պտտել 90°-ով և երկու անգամ ձգել աջ ու ձախ։</p>', guess: ['Կարևո՞ր է, թե որն ենք անում առաջինը։', ['Ոչ, արդյունքը նույնն է', 'Այո, արդյունքները տարբեր են'], 1, 'Թվերը բազմապատկելիս կարգը կարևոր չէ։ Իսկ շարժումները թվեր չեն. նախ գուլպա, հետո կոշիկ. հակառակն ուրիշ բան է։'] },
-        { c: 4, t: '<p>Ստուգենք։ Ձախում նախ պտտում ենք, հետո ձգում։ Աջում՝ նախ ձգում, հետո պտտում։</p>', do: 'Սեղմիր «Սկսել»։', ok: s => s.p >= 2, ctl: ['run'], after: () => '<p>Մեկը պառկած է, մյուսը՝ կանգնած։ Դրա համար էլ մատրիցների համար AB-ն և BA-ն սովորաբար տարբեր են։ Բազմապատկել այստեղ նշանակում է մի շարժումն անել մյուսից հետո։</p>' },
+        { c: 2, t: '<p>Երկու շարժում ունենք. պտտել 90°-ով և երկու անգամ ձգել աջ ու ձախ։</p>', guess: ['Կարևո՞ր է, թե որն ենք անում առաջինը։', ['Ոչ, արդյունքը նույնն է', 'Այո, արդյունքները տարբեր են'], 1, 'Թվերը բազմապատկելիս կարգը կարևոր չէ։ Իսկ շարժումները թվեր չեն. նախ գուլպա, հետո կոշիկ. հակառակն ուրիշ բան է։'] },
+        { c: 2, t: '<p>Ստուգենք։ Ձախում նախ պտտում ենք, հետո ձգում։ Աջում՝ նախ ձգում, հետո պտտում։</p>', do: 'Սեղմիր «Սկսել»։', ok: s => s.p >= 2, ctl: ['run'], after: () => '<p>Մեկը պառկած է, մյուսը՝ կանգնած։ Դրա համար էլ մատրիցների համար AB-ն և BA-ն սովորաբար տարբեր են։ Բազմապատկել այստեղ նշանակում է մի շարժումն անել մյուսից հետո։</p>' },
     ],
     ctl: { run: { k: 'btn', t: 'Սկսել', on: s => { s.p = 0; s.run = true; s.t0 = null; } } },
     what: [
         ['Ո՞ր մատրիցը ոչինչ չի փոխում։', 'Այն, որի սլաքները մնում են իրենց տեղում. առաջին սյունակը (1; 0) է, երկրորդը՝ (0; 1)։ Այն կոչվում է միավոր մատրից և այստեղ նույնն է անում, ինչ 1-ը՝ թվերի բազմապատկման մեջ։'],
         ['Կարո՞ղ է մատրիցը տեղաշարժել սկզբնակետը։', 'Ոչ։ Զրո քայլ վարդագույնով և զրո քայլ կապույտով միշտ նույն տեղն է։ Տեղաշարժի համար խաղերում ավելացնում են ևս մեկ չափում և օգտվում 4×4 մատրիցներից։'],
-        ['Պտույտը սեփական ուղղություն ունի՞։', '90°-ով պտույտն իրական ուղղություն չունի. ոչ մի սլաք չի մնում իր ուղղի վրա։ Բայց եթե թույլ տանք կոմպլեքս թվեր, սեփական արժեքներ կգտնվեն՝ i և -i։'],
+        ['Իսկ ո՞ւր կորավ մակերեսը։', 'Նայիր, թե ինչ եղավ քառակուսու հետ. երբեմն մեծացավ, երբեմն՝ ոչ։ Դրա մասին առանձին փորձ կա. «Քանի՞ անգամ մեծացավ Հայաստանը»։'],
     ],
     tip(s, k) { const g = s.g, v = s[k]; return [g.ox + v[0] * g.U, g.oy - v[1] * g.U]; },
-    near(s, x, y) { if (!s.g) return null; if (s.view === 'eig') return Math.hypot(x - s.g.ox, y - s.g.oy) < s.g.U * 3 ? 'v' : null; if (s.view === 'order') return null; const l = ['a', 'b'].map(k => { const [X, Y] = this.tip(s, k); return [Math.hypot(X - x, Y - y), k]; }).sort((p, q) => p[0] - q[0])[0]; return l[0] < 34 ? l[1] : null; },
+    near(s, x, y) { if (!s.g) return null; if (s.view === 'order') return null; const l = ['a', 'b'].map(k => { const [X, Y] = this.tip(s, k); return [Math.hypot(X - x, Y - y), k]; }).sort((p, q) => p[0] - q[0])[0]; return l[0] < 34 ? l[1] : null; },
     over(s, x, y) { return !!this.near(s, x, y); },
-    grab(s, x, y) { const k = this.near(s, x, y); if (k && k !== 'v') s.pick = k; return k ? { k } : null; },
-    move(s, x, y, h) { const g = s.g, v = [(x - g.ox) / g.U, (g.oy - y) / g.U]; if (h.k === 'v') return this.turn(s, Math.atan2(v[1], v[0])); s[h.k] = v.map((q, i) => MAT.snap(clamp(q, i ? -2.6 : -g.wide, i ? 3 : g.wide))); },
-    turn(s, q) { s.q = q; const k = MAT.lines.findIndex(l => Math.abs(Math.sin(q - l)) < .035); if (k >= 0) { s.q = MAT.lines[k] + (Math.cos(q - MAT.lines[k]) < 0 ? Math.PI : 0); if (!s.found.includes(k)) s.found.push(k); } },
-    key(s, dx, dy, enter) { if (s.view === 'eig') return this.turn(s, s.q - (dx || dy) * .06); if (enter) s.pick = s.pick === 'a' ? 'b' : 'a'; else { const v = s[s.pick]; s[s.pick] = [Math.round((v[0] + dx * .5) * 2) / 2, Math.round((v[1] - dy * .5) * 2) / 2]; } },
+    grab(s, x, y) { const k = this.near(s, x, y); if (k) s.pick = k; return k ? { k } : null; },
+    move(s, x, y, h) { const g = s.g, v = [(x - g.ox) / g.U, (g.oy - y) / g.U]; s[h.k] = v.map((q, i) => MAT.snap(clamp(q, i ? -2.6 : -g.wide, i ? 3 : g.wide))); },
+    key(s, dx, dy, enter) { if (enter) s.pick = s.pick === 'a' ? 'b' : 'a'; else { const v = s[s.pick]; s[s.pick] = [Math.round((v[0] + dx * .5) * 2) / 2, Math.round((v[1] - dy * .5) * 2) / 2]; } },
     draw(c, W, H, s, t) {
         const { path, disc, box, text, critter, arrow, C } = ART.pen, small = W < 500; c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); if (s.view === 'order') return this.order(c, W, H, s, t);
-        const U = small ? 62 : 84, ox = Math.round(W * (s.view === 'eig' ? .5 : .47)), oy = Math.round(H * (s.view === 'eig' ? .52 : .62)), g = s.g = { U, ox, oy, wide: (Math.min(ox, W - ox) - 14) / U }, a = s.a, b = s.b, to = (x, y) => [ox + U * (x * a[0] + y * b[0]), oy - U * (x * a[1] + y * b[1])], pt = (x, y) => [ox + U * x, oy - U * y], vec = (v, col, w = 7) => { if (Math.hypot(...v) > .05) { arrow(c, ox, oy, ...pt(...v), { w: w + 5, h: 20 }); arrow(c, ox, oy, ...pt(...v), { w, s: col, h: 20 }); } };
+        const U = small ? 62 : 84, ox = Math.round(W * .47), oy = Math.round(H * .62), g = s.g = { U, ox, oy, wide: (Math.min(ox, W - ox) - 14) / U }, a = s.a, b = s.b, to = (x, y) => [ox + U * (x * a[0] + y * b[0]), oy - U * (x * a[1] + y * b[1])], pt = (x, y) => [ox + U * x, oy - U * y], vec = (v, col, w = 7) => { if (Math.hypot(...v) > .05) { arrow(c, ox, oy, ...pt(...v), { w: w + 5, h: 20 }); arrow(c, ox, oy, ...pt(...v), { w, s: col, h: 20 }); } };
         for (let i = -9; i <= 9; i++) { path(c, [pt(i, -9), pt(i, 9)], { w: 1, s: '#dcd8df' }); path(c, [pt(-9, i), pt(9, i)], { w: 1, s: '#dcd8df' }); }
-        if (s.view !== 'eig') {
-            const d = MAT.det(s); for (let i = -14; i <= 14; i++) { path(c, [to(i, -14), to(i, 14)], { w: i ? 1.8 : 3, s: i ? '#b79fd6' : '#7a5aa6' }); path(c, [to(-14, i), to(14, i)], { w: i ? 1.8 : 3, s: i ? '#b79fd6' : '#7a5aa6' }); }
-            path(c, [to(0, 0), to(1, 0), to(1, 1), to(0, 1)], { f: s.view === 'area' ? (d >= 0 ? '#c4ebbf' : '#ffc2da') : '#fff3b0', w: 4 });
-            if (s.goal) { const [p, q] = s.goal; c.setLineDash([9, 8]); path(c, [pt(0, 0), pt(...p), pt(p[0] + q[0], p[1] + q[1]), pt(...q)], { w: 5, s: C.R, close: true }); c.setLineDash([]); }
-            c.save(); c.transform(a[0], -a[1], -b[0], b[1], ox, oy); critter(c, 4, U * .5, 0, U * .43, C.Y, { u: (t / 7) % 1, look: { x: .5, y: -.4 } }); c.restore();
-            vec(b, C.B); vec(a, C.M); for (const [k, col] of [['b', C.B], ['a', C.M]]) { const [x, y] = this.tip(s, k); disc(c, x, y, s.pick === k && document.activeElement === lab?.cv ? 13 : 10, C.W, 4); disc(c, x, y, 4.5, col, 0); }
-        } else {
-            const v = [.92 * Math.cos(s.q), .92 * Math.sin(s.q)], w = [a[0] * v[0] + b[0] * v[1], a[1] * v[0] + b[1] * v[1]], hit = MAT.lines.findIndex(l => Math.abs(Math.sin(s.q - l)) < .002); for (const k of s.found) { const l = MAT.lines[k]; path(c, [pt(-9 * Math.cos(l), -9 * Math.sin(l)), pt(9 * Math.cos(l), 9 * Math.sin(l))], { w: 12, s: C.Y }); }
-            vec(w, C.O, 8); vec(v, C.W, 6); disc(c, ...pt(...v), 10, C.W, 4); const name = (str, q, k) => { const m = Math.hypot(...q); text(c, str, ...pt(q[0] + q[0] / m * k - q[1] / m * .3, q[1] + q[1] / m * k + q[0] / m * .3), 22); }; name('v', v, .1); name('Av', w, .25); if (hit >= 0) { box(c, W - 122, 16, 106, 46, C.Y, 4); text(c, `× ${hit ? 1 : 3}`, W - 69, 40, 26); }
-        }
+        for (let i = -14; i <= 14; i++) { path(c, [to(i, -14), to(i, 14)], { w: i ? 1.8 : 3, s: i ? '#b79fd6' : '#7a5aa6' }); path(c, [to(-14, i), to(14, i)], { w: i ? 1.8 : 3, s: i ? '#b79fd6' : '#7a5aa6' }); }
+        path(c, [to(0, 0), to(1, 0), to(1, 1), to(0, 1)], { f: '#fff3b0', w: 4 });
+        if (s.goal) { const [p, q] = s.goal; c.setLineDash([9, 8]); path(c, [pt(0, 0), pt(...p), pt(p[0] + q[0], p[1] + q[1]), pt(...q)], { w: 5, s: C.R, close: true }); c.setLineDash([]); }
+        c.save(); c.transform(a[0], -a[1], -b[0], b[1], ox, oy); critter(c, 4, U * .5, 0, U * .43, C.Y, { u: (t / 7) % 1, look: { x: .5, y: -.4 } }); c.restore();
+        vec(b, C.B); vec(a, C.M); for (const [k, col] of [['b', C.B], ['a', C.M]]) { const [x, y] = this.tip(s, k); disc(c, x, y, s.pick === k && document.activeElement === lab?.cv ? 13 : 10, C.W, 4); disc(c, x, y, 4.5, col, 0); }
         const f = v => String(Math.round(v * 100) / 100).replace('.', ','), bw = 128; c.fillStyle = 'rgba(255,255,255,.92)'; c.fillRect(10, 10, bw + 24, 92); path(c, [[32, 18], [20, 18], [20, 94], [32, 94]], { w: 4 }); path(c, [[bw + 12, 18], [bw + 24, 18], [bw + 24, 94], [bw + 12, 94]], { w: 4 }); for (const [v, x, col] of [[a, 54, '#b02590'], [b, 112, '#2f57c9']]) { text(c, f(v[0]), x, 38, 23, col); text(c, f(v[1]), x, 76, 23, col); }
-        if (s.view === 'area') { const d = MAT.det(s), str = `որոշիչը՝ ${f(d)}`; c.font = '700 21px Sans'; const w = c.measureText(str).width + 26; box(c, W - w - 14, 16, w, 44, Math.abs(d) < .01 ? C.O : d > 0 ? '#c4ebbf' : '#ffc2da', 4); text(c, str, W - 14 - w / 2, 39, 21); }
     },
     order(c, W, H, s, t) {   // two halves: turn then stretch, stretch then turn
         const { path, text, critter, box, C } = ART.pen, small = W < 500; if (s.run) { s.t0 ??= t; s.p = calm.matches ? 2 : Math.min(2, (t - s.t0) / 1.5); if (s.p >= 2) s.run = false; } const e = [ease(clamp(s.p)), ease(clamp(s.p - 1))];
@@ -1130,7 +1298,7 @@ const ROAD = (() => {
     return { h: x => { const p = at(x), t = (x - p.x0) / p.h; return p.a.reduceRight((s, v) => s * t + v, 0); }, d: x => { const p = at(x), t = (x - p.x0) / p.h; return p.a.reduceRight((s, v, i) => i ? s * t + v * i : s, 0) / p.h; }, flat: [3, 5.5, 8] };
 })();
 const LAB_ROAD = {
-    id: 'road', t: 'Որքա՞ն է թեք սարի արահետը', d: 'Ածանցյալը և ինտեգրալը՝ քայլելով։', l: 'su', min: 12, sections: ['analysis-calculus', 'numerical-optimization'], re: /անալիզ|calculus|ածանցյալ|ինտեգրալ/,
+    id: 'road', g: 'analysis', videos: [['Մաթեմատիկական անալիզի էությունը', 'WUvTyaaNkzM', 'en', '3Blue1Brown'], ['Ածանցյալի պարադոքսը', '9vKqVkMQHKk', 'en', '3Blue1Brown'], ['Ինտեգրալը և անալիզի հիմնական թեորեմը', 'rfG8ce4nNh0', 'en', '3Blue1Brown']], t: 'Որքա՞ն է թեք սարի արահետը', d: 'Ածանցյալը և ինտեգրալը՝ քայլելով։', l: 'su', min: 12, sections: ['analysis-calculus', 'numerical-optimization'], re: /անալիզ|calculus|ածանցյալ|ինտեգրալ/,
     see: 'Սարի արահետի կտրվածք։ Աջ և ձախ սլաքները շարժում են քայլողին',
     chapters: [['Երկու կետ', s => Object.assign(s, { view: 'walk', x: .6, A: 1, B: 7 })], ['Մոտեցրու', s => Object.assign(s, { view: 'limit', A: 1.5, dx: 4 })], ['Թեքության գրաֆիկը', s => Object.assign(s, { view: 'slope', x: 0, seen: new Set() })], ['Գագաթը', s => Object.assign(s, { view: 'flags', x: 1, flags: [] })], ['Հետդարձ', s => Object.assign(s, { view: 'area', n: 4, open: false })]],
     start: () => ({ x: .6, A: 1, B: 7, dx: 4, n: 4, seen: new Set(), flags: [], view: 'walk' }),
@@ -1188,13 +1356,93 @@ const LAB_ROAD = {
 };
 const slope2 = s => (ROAD.h(s.B) - ROAD.h(s.A)) / (s.B - s.A), walk = (s, v) => { const a = Math.round(Math.min(s.x, v) * 10), b = Math.round(Math.max(s.x, v) * 10); for (let i = a; i <= b; i++) s.seen.add(i); s.x = v; };
 
-// Guided experiments, few and deep, after the pattern of fizika.am: chapters, one big scene, a guess before the answer,
+// Projection and the scalar product: the shadow of an arrow, its sign, and the nearest point of a road
+const DOT = { of: (a, b) => a[0] * b[0] + a[1] * b[1], on: (v, u) => { const k = DOT.of(v, u) / DOT.of(u, u); return [k * u[0], k * u[1]]; }, road: [2, 1], house: [.5, 2.75] };
+const LAB_SHADOW = {
+    ...PLANE.hands, id: 'shadow', g: 'linear', t: 'Սլաքի ստվերը', d: 'Պրոյեկցիա և սկալյար արտադրյալ. ինչքա՞ն են երկու սլաք նույն կողմը նայում։', l: 'su', min: 5, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra|վեկտոր/,
+    videos: [['Սկալյար արտադրյալ և երկակիություն', 'LyGKycYT2v0', 'en', '3Blue1Brown']],
+    see: 'Սլաք, նրա ստվերը և արևը։ Սլաքների ստեղներով շարժիր սլաքի ծայրը, Enter-ով անցիր մյուս սլաքին',
+    chapters: [['Ստվեր', s => Object.assign(s, { view: 'sun', v: [1, 2], free: ['v'], pick: 'v' })], ['Սկալյար արտադրյալ', s => Object.assign(s, { view: 'dot', v: [1, 2], u: [3, 1], free: ['v', 'u'], pick: 'v' })], ['Ամենամոտ կետը', s => Object.assign(s, { view: 'road', k: -1.1, free: [] })]],
+    start: () => ({ view: 'sun', v: [1, 2], u: [3, 1], k: -1.1, free: ['v'], pick: 'v' }),
+    steps: [
+        { c: 0, t: '<p>Արևը ճիշտ վերևում է։ Սլաքը գետնին ստվեր է գցում։ Մաթեմատիկայում այդ ստվերը կոչվում է <b>պրոյեկցիա</b>։</p>', do: 'Շարժիր սլաքի ծայրն այնպես, որ ստվերի երկարությունը 2 լինի, իսկ սլաքը գետնին չպառկի։', ok: s => Math.abs(Math.abs(s.v[0]) - 2) < .03 && s.v[1] > .4, after: () => '<p>Այսպիսի սլաքներ անվերջ շատ կան. ինչ բարձրություն էլ ունենան, ստվերը նույնն է։ Պրոյեկցիան մի բան հիշում է, մի բան՝ մոռանում։</p>' },
+        { c: 0, t: '<p>Սլաքը կա, բայց ստվեր չունի։ Հնարավո՞ր է։</p>', do: 'Ստվերը դարձրու 0, սլաքը՝ ոչ։', ok: s => Math.abs(s.v[0]) < .03 && s.v[1] > .4, after: () => '<p>Ստվերն անհետանում է, երբ սլաքն ուղղահայաց է գետնին։</p>' },
+        { c: 1, t: `<p>Հիմա գետնի փոխարեն ${PLANE.ink('b', 'կապույտ')} սլաքն է, և լույսը միշտ ուղղահայաց է նրան։ ${PLANE.ink('a', 'Վարդագույնի')} ստվերի երկարությունը բազմապատկենք կապույտի երկարությամբ։ Ստացվածը <b>սկալյար արտադրյալն</b> է։</p><p>Հաշվելն ավելի հեշտ է. բազմապատկում ենք համապատասխան թվերը և գումարում։ Տե՛ս ներքևում։</p>`, do: 'Ստացիր 0, բայց ոչ մի սլաք մի զրոյացրու։', ok: s => Math.abs(DOT.of(s.v, s.u)) < .02 && PLANE.long(s.v) > .4 && PLANE.long(s.u) > .4, after: () => '<p>Ստվեր չկա, ուրեմն սլաքներն ուղղահայաց են։ Համակարգիչը հենց այսպես է իմանում, որ անկյունն ուղիղ է. երկու բազմապատկում, մեկ գումարում։</p>' },
+        { c: 1, t: '<p>Արտադրյալը կարող է նաև բացասական լինել։</p>', do: 'Ստացիր -3 կամ ավելի փոքր թիվ։', ok: s => DOT.of(s.v, s.u) <= -3, after: () => '<p>Ստվերն ընկավ մյուս կողմը, անկյունը բութ է։ Դրական թիվն ասում է, որ սլաքները մոտավորապես նույն կողմն են նայում, բացասականը՝ որ հակառակ կողմեր։</p>' },
+        { c: 1, t: '<p>Աննան և Դավիթը նույն երկու ֆիլմը գնահատել են -5-ից 5 թվերով։ Աննան տվել է (4; -3), Դավիթը՝ (3; -4)։</p>', guess: ['Ի՞նչ է ասում սկալյար արտադրյալը նրանց մասին։', ['24. ճաշակները մոտ են', '0. ճաշակների միջև կապ չկա', '-24. ճաշակները հակառակ են'], 0, '4 · 3 + (-3) · (-4) = 24, մեծ դրական թիվ։ Խորհուրդ տվող կայքերն այսպես են մարդկանց համեմատում, միայն թե երկու ֆիլմի փոխարեն հարյուրավոր թվեր կան։'] },
+        { c: 2, t: '<p>Ճանապարհի մոտ տուն կա, և պարան է ձգված եռանկյունից մինչև տուն։</p>', do: 'Տար եռանկյունը ճանապարհով այնտեղ, որտեղ պարանն ամենակարճն է։', ok: s => Math.abs(s.k - .75) < .02, after: () => '<p>Ամենակարճ պարանն ուղղահայաց է ճանապարհին։ Ամենամոտ կետը տան ստվերն է ճանապարհի վրա, և այն կարելի է հաշվել առանց փնտրելու. (տուն · ճանապարհ) : (ճանապարհ · ճանապարհ) = 3,75 : 5 = 0,75 ճանապարհի սլաք։</p><p>Նույն կերպ են կետերի միջով ամենահարմար ուղիղը տանում. դա էլ է ամենամոտ կետի որոնում, միայն թե ավելի մեծ տարածության մեջ։</p>' },
+    ],
+    live: s => { const { f, ink } = PLANE, m = v => v < 0 ? `(${f(v)})` : f(v); return s.view === 'dot' ? `<p class="formula">${ink('a', f(s.v[0]))} · ${ink('b', m(s.u[0]))} + ${ink('a', m(s.v[1]))} · ${ink('b', m(s.u[1]))} = ${f(DOT.of(s.v, s.u))}</p>` : ''; },
+    what: [
+        ['Ինչո՞ւ է արդյունքը նույնը, եթե սլաքները տեղերով փոխենք։', 'Բանաձևում թվերը պարզապես բազմապատկվում են, իսկ բազմապատկման կարգը կարևոր չէ։ Ստվերները տարբեր են, բայց մյուս սլաքի երկարությամբ բազմապատկած նույն թիվն են տալիս։'],
+        ['Ի՞նչ կապ ունի սա կոսինուսի հետ։', 'Եթե երկու սլաքի երկարությունն էլ 1 է, սկալյար արտադրյալը հենց անկյան կոսինուսն է։'],
+        ['Ֆիզիկայում որտե՞ղ է հանդիպում։', 'Աշխատանքն ուժի և տեղափոխության սկալյար արտադրյալն է։ Երբ սահնակը պարանով ես քաշում, օգնում է միայն ուժի այն մասը, որը ճանապարհի ուղղությամբ է։'],
+    ],
+    over(s, x, y) { if (s.view !== 'road') return !!this.near(s, x, y); if (!s.g) return false; const [X, Y] = PLANE.at(s.g, [s.k * 2, s.k]); return Math.hypot(x - X, y - Y + 20) < 42; },
+    grab(s, x, y) { if (s.view === 'road') return this.over(s, x, y) ? { k: 'road' } : null; return PLANE.hands.grab.call(this, s, x, y); },
+    move(s, x, y, h) { if (h.k !== 'road') return PLANE.hands.move.call(this, s, x, y, h); this.walk(s, DOT.of(PLANE.un(s.g, x, y), DOT.road) / 5); }, walk(s, k) { s.k = clamp(k, -1.5, 1.6); if (Math.abs(s.k - .75) < .035) s.k = .75; },
+    key(s, dx, dy, enter) { if (s.view === 'road') { if (!enter) this.walk(s, Math.round((s.k + (dx || -dy) * .05) * 20) / 20); } else PLANE.hands.key.call(this, s, dx, dy, enter); },
+    draw(c, W, H, s, t) {
+        const { path, disc, box, critter, C } = ART.pen, u = (t / 7) % 1, sun = (x, y, r) => { for (let i = 0; i < 12; i++) { const q = i * TAU / 12 + t * .25; path(c, [[x + (r + 7) * Math.cos(q), y + (r + 7) * Math.sin(q)], [x + (r + 15) * Math.cos(q), y + (r + 15) * Math.sin(q)]], { w: 4 }); } critter(c, 0, x, y + r, r, C.Y, { u, legs: false, look: { x: 0, y: .8 } }); };
+        if (s.view === 'sun') {
+            const g = PLANE.set(s, W, H, { y: .8, u: 90, v: 72 }), at = v => PLANE.at(g, v), [x, y] = at(s.v), Y = g.oy; PLANE.paper(c, g, '#e4eefc'); path(c, [[-10, Y], [W + 10, Y], [W + 10, H + 10], [-10, H + 10]], { f: '#cfe9c6', w: 6 }); for (let i = 0; i < 13; i++) { const X = W * (i + .5) / 13, far = Math.min(x, g.ox) < X && X < Math.max(x, g.ox), stop = far ? lerp(Y, y, (X - g.ox) / (x - g.ox)) : Y; path(c, [[X, 84], [X, Math.max(84, stop - 5)]], { w: 3, s: '#f3d24c' }); }
+            path(c, [[g.ox, Y], [x, Y]], { w: 15, s: C.V }); c.setLineDash([7, 7]); path(c, [[x, y], [x, Y]], { w: 3 }); c.setLineDash([]); sun(clamp(x, 60, W - 60), 48, 27); PLANE.vec(c, g, s.v, C.M, { w: 8 }); PLANE.knob(c, s, 'v', C.M); PLANE.board(c, W, `ստվերը՝ ${PLANE.f(Math.abs(s.v[0]))}`, C.W, { y: H - 58, left: true }); return;
+        }
+        if (s.view === 'dot') {
+            const g = PLANE.set(s, W, H, { y: .6, u: 80, v: 58 }), at = v => PLANE.at(g, v), d = DOT.of(s.v, s.u); PLANE.paper(c, g); const L = PLANE.long(s.u); if (L > .05) { const e = s.u.map(v => v / L), p = DOT.on(s.v, s.u), n = [-e[1], e[0]], up = DOT.of(s.v, n) >= 0 ? 1 : -1; c.setLineDash([9, 9]); path(c, [at(e.map(v => -9 * v)), at(e.map(v => 9 * v))], { w: 3, s: '#8fa6dd' }); c.setLineDash([]); for (let i = -7; i <= 7; i++) { const b = [p[0] + e[0] * i * .45, p[1] + e[1] * i * .45]; path(c, [at([b[0] + n[0] * up * 6, b[1] + n[1] * up * 6]), at([b[0] + n[0] * up * .1, b[1] + n[1] * up * .1])], { w: 2, s: '#f1dc8a' }); }
+                c.globalAlpha = .5; path(c, [at([0, 0]), at(p)], { w: 30, s: C.V }); c.globalAlpha = 1; c.setLineDash([7, 7]); path(c, [at(s.v), at(p)], { w: 3 }); c.setLineDash([]); if (Math.abs(DOT.of(s.v, n)) > .3) { const k = .2, dir = DOT.of(p, e) > 0 ? -1 : 1, q = [p[0] + e[0] * k * dir, p[1] + e[1] * k * dir]; path(c, [at(q), at([q[0] + n[0] * k * up, q[1] + n[1] * k * up]), at([p[0] + n[0] * k * up, p[1] + n[1] * k * up])], { w: 3, close: false }); } }
+            PLANE.vec(c, g, s.u, C.B, { w: 7 }); PLANE.vec(c, g, s.v, C.M, { w: 7 }); PLANE.knob(c, s, 'u', C.B); PLANE.knob(c, s, 'v', C.M); PLANE.board(c, W, `արտադրյալը՝ ${PLANE.f(d)}`, Math.abs(d) < .02 ? C.Y : d > 0 ? '#c4ebbf' : '#ffc2da'); return;
+        }
+        const g = PLANE.set(s, W, H, { x: .44, y: .7, u: 92, v: 68 }), at = v => PLANE.at(g, v), P = [s.k * 2, s.k], h = at(DOT.house), me = at(P), far = Math.hypot(P[0] - DOT.house[0], P[1] - DOT.house[1]), best = Math.abs(s.k - .75) < .02; c.fillStyle = '#dff3d8'; c.fillRect(0, 0, W, H); path(c, [at([-10, -5]), at([10, 5])], { w: 40 }); path(c, [at([-10, -5]), at([10, 5])], { w: 31, s: '#8b8793' }); c.setLineDash([18, 16]); path(c, [at([-10, -5]), at([10, 5])], { w: 3.5, s: C.W }); c.setLineDash([]);
+        path(c, [[me[0], me[1] - 24], h], { w: 6, s: best ? C.M : '#8a5a2b' }); if (best) { const e = [2 / Math.sqrt(5), 1 / Math.sqrt(5)], k = .26, a = at([P[0] + e[0] * k, P[1] + e[1] * k + .26]), b = at([P[0] + e[0] * k - e[1] * k, P[1] + e[1] * k + e[0] * k + .26]), d = at([P[0] - e[1] * k, P[1] + e[0] * k + .26]); path(c, [a, b, d], { w: 4, close: false }); }
+        box(c, h[0] - 34, h[1] - 42, 68, 54, C.W, 5); path(c, [[h[0] - 45, h[1] - 38], [h[0], h[1] - 82], [h[0] + 45, h[1] - 38]], { f: C.R, w: 5 }); box(c, h[0] - 9, h[1] - 18, 18, 30, C.B, 4); critter(c, 3, me[0], me[1] + 2 - (best ? Math.abs(Math.sin(t * 6)) * 8 : 0), 30, C.M, { u, look: { x: clamp((h[0] - me[0]) / 90, -1, 1), y: -.8 }, arms: best ? [[-33, -20], [33, -20]] : [[22, -20]] }); PLANE.board(c, W, `պարանը՝ ${PLANE.f(far)}`, best ? C.Y : C.W);
+    },
+};
+
+// Linear combinations and span: a creature that knows two kinds of step. Which places can it reach?
+const SPAN = { at: s => [0, 1].map(i => s.a * s.u[i] + s.b * s.v[i] + s.c * s.w[i]), on: s => PLANE.is(SPAN.at(s), s.star) };
+const LAB_SPAN = {
+    ...PLANE.hands, id: 'span', g: 'linear', t: 'Երկու քայլ, ամբողջ հարթություն', d: 'Եթե քայլելու միայն երկու ձև գիտես, ո՞ւր կարող ես հասնել։', l: 'su', min: 5, sections: ['algebra-linear'], re: /գծային հանրահաշիվ|linear algebra/,
+    videos: [['Վեկտորներ', '7-r7Z2iH0Ps', 'hy', '3blue1brown հայերեն'], ['Գծային կոմբինացիա, թաղանթ և բազիս', 'k7RM-ot2NWY', 'en', '3Blue1Brown']],
+    see: 'Վանդակավոր հարթություն, երկու սլաք և եռանկյուն, որը քայլում է դեպի աստղը։ Նրան շարժում են նկարի տակի սահիչները',
+    chapters: [['Քայլեր', s => Object.assign(s, { u: [2, 1], v: [-1, 1], a: 0, b: 0, c: 0, star: [3, 0], free: [], dots: false, third: false })], ['Երբ ուղին մեկն է', s => Object.assign(s, { u: [2, 1], v: [-1, 1], a: 0, b: 0, c: 0, star: null, free: ['v'], dots: true, third: false })], ['Երրորդ սլաքը', s => Object.assign(s, { u: [2, 1], v: [-1, 1], a: 0, b: 0, c: 0, star: [1, 2], ways: [], free: [], dots: false, third: true })]],
+    start: () => ({ u: [2, 1], v: [-1, 1], w: [1, 2], a: 0, b: 0, c: 0, star: [3, 0], ways: [], free: [], pick: 'v', p: [0, 0] }),
+    steps: [
+        { c: 0, t: `<p>Այս եռանկյունը քայլելու երկու ձև գիտի։ ${PLANE.ink('a', 'Վարդագույն')} քայլը տանում է (2; 1), ${PLANE.ink('b', 'կապույտը')}՝ (-1; 1)։ Հետ քայլել նույնպես կարող է։</p>`, do: 'Սահիչներով տար նրան աստղի մոտ։', ok: s => SPAN.on(s), ctl: ['a', 'b'], after: () => '<p>Մեկ վարդագույն քայլ առաջ, մեկ կապույտ քայլ հետ։ Այսպիսի գումարը կոչվում է <b>գծային կոմբինացիա</b>։</p>' },
+        { c: 0, t: '<p>Քայլի կեսն էլ է քայլ։</p>', do: 'Հասիր նոր աստղին։', ok: s => SPAN.on(s), ctl: ['a', 'b'], set: s => Object.assign(s, { star: [1.5, 1.5], a: 0, b: 0 }), after: () => '<p>Մեկ վարդագույն և կես կապույտ։ Սլաքի առջևի թիվը կարող է լինել ցանկացած՝ կոտորակ, բացասական, զրո։</p>' },
+        { c: 0, t: '<p>Փոքր կետերն այն տեղերն են, որտեղ եռանկյունը հասնում է ամբողջ և կես քայլերով։</p>', set: s => Object.assign(s, { star: null, dots: true }), guess: ['Կա՞ տեղ, որտեղ այս երկու քայլով հասնել չի լինի։', ['Այո, հեռու կետերը', 'Ոչ, կարելի է հասնել ամեն տեղ'], 1, 'Ցանկացած կետի համար երկու ճիշտ թիվ կգտնվի, ընդ որում՝ միայն մեկ զույգ։ Բոլոր տեղերը, որտեղ սլաքները կարող են հասցնել, միասին կոչվում են դրանց <b>գծային թաղանթ</b>։ Այստեղ դա ամբողջ հարթությունն է։'] },
+        { c: 1, t: '<p>Հիմա փոխենք հենց քայլը։ Հետևիր փոքր կետերին։</p>', do: 'Քաշիր կապույտ սլաքի ծայրն այնպես, որ բոլոր կետերը հայտնվեն մեկ ուղղի վրա։', ok: s => Math.abs(PLANE.det(s.u, s.v)) < .01 && PLANE.long(s.v) > .4, after: () => '<p>Կապույտն ընկավ վարդագույնի ուղղի վրա և այլևս նոր ուղղություն չի տալիս։ Այսպիսի սլաքները <b>գծորեն կախված</b> են, և դրանց թաղանթը միայն մեկ ուղիղ է։</p>' },
+        { c: 1, t: '<p>Սլաքները նույն ուղղի վրա են, իսկ աստղը՝ ոչ։ Փորձիր սահիչները. եռանկյունը միշտ կողքով կանցնի։</p>', do: 'Փոխիր կապույտ սլաքը և հասիր աստղին։', ok: s => SPAN.on(s), ctl: ['a', 'b'], set: s => Object.assign(s, { u: [2, 1], v: [-2, -1], star: [1, 2], a: 0, b: 0 }), after: () => '<p>Հենց կապույտը շեղվեց այդ ուղղից, ամբողջ հարթությունը նորից բացվեց։</p>' },
+        { c: 2, t: `<p>Ավելացրինք երրորդ՝ ${PLANE.ink('c', 'նարնջագույն')} քայլը. այն տանում է (1; 2)։ Օգո՞ւտ կա դրանից։</p>`, do: 'Հասիր աստղին երկու տարբեր ձևով։', ok: s => s.ways.length > 1, ctl: ['a', 'b', 'c'], after: s => `<p>Քո ձևերը՝ ${s.ways.slice(0, 2).map(w => `(${w.map(PLANE.f).join('; ')})`).join(' և ')}։ Նարնջագույնը վարդագույնի և կապույտի գումարն է, ուստի նոր տեղ չի տալիս, միայն նոր ճանապարհներ, այն էլ՝ անվերջ շատ։</p><p>Երկու անկախ սլաքն արդեն բավական էր։ Այսպիսի հավաքածուն կոչվում է <b>բազիս</b>։</p>` },
+        { c: 2, t: '<p>Եվ վերջին հարցը։</p>', guess: ['Քանի՞ սլաք է պետք, որ սենյակի ցանկացած կետին հասնես։', ['2', '3', '4'], 1, 'Երկու սլաքը միայն մի հարթություն կտա, օրինակ՝ հատակը։ Երրորդը պետք է հատակից դուրս նայի։ Բազիսի սլաքների քանակը հենց <b>չափողականությունն</b> է. սենյակինը 3 է։'] },
+    ],
+    ctl: { a: { k: 'slider', t: 'Վարդագույն քայլեր', min: -3, max: 3, step: .5 }, b: { k: 'slider', t: 'Կապույտ քայլեր', min: -3, max: 3, step: .5 }, c: { k: 'slider', t: 'Նարնջագույն քայլեր', min: -3, max: 3, step: .5 } },
+    live: s => { const { f, ink, pair } = PLANE, term = (k, n, v) => `${ink(k, f(n))} · ${pair(v)}`; return `<p class="formula">${term('a', s.a, s.u)} + ${term('b', s.b, s.v)}${s.third ? ' + ' + term('c', s.c, s.w) : ''} = ${pair(SPAN.at(s))}</p>`; },
+    what: [
+        ['Ինչո՞ւ է այդ ուղիղը միշտ անցնում սկզբնակետով։', 'Որովհետև բոլոր թվերը կարող են զրո լինել, իսկ զրո քայլ անելը տեղում մնալն է։ Գծային թաղանթում սկզբնակետը միշտ կա։'],
+        ['Որտե՞ղ է սա հանդիպում համակարգչում։', 'Էկրանի ամեն կետը երեք լույս ունի՝ կարմիր, կանաչ և կապույտ։ Գույնը դրանց գծային կոմբինացիան է. փոխվում են միայն երեք թվերը։ Բայց այստեղ հետ քայլել չի կարելի, դրա համար էլ էկրանն ամեն գույն չէ, որ կարող է ցույց տալ։'],
+        ['Պարտադի՞ր է, որ բազիսի սլաքներն ուղղահայաց լինեն։', 'Ոչ, բավական է, որ նույն ուղղի վրա չլինեն։ Ուղղահայացները պարզապես ավելի հարմար են. դրանցով թվերն ավելի հեշտ է գտնել։'],
+    ],
+    draw(c, W, H, s, t) {
+        const { path, disc, star, critter, C } = ART.pen, g = PLANE.set(s, W, H, { u: 76, v: 58, y: .6 }), at = v => PLANE.at(g, v), end = SPAN.at(s), won = s.star && SPAN.on(s), side = PLANE.det(s.u, s.v); PLANE.paper(c, g);
+        for (let i = -8; i <= 8; i++) { const l = (p, q) => path(c, [at([i * p[0] - 9 * q[0], i * p[1] - 9 * q[1]]), at([i * p[0] + 9 * q[0], i * p[1] + 9 * q[1]])], { w: 1.6, s: '#d9cbee' }); l(s.u, s.v); l(s.v, s.u); }
+        if (s.dots) for (let i = -9; i <= 9; i++) for (let j = -9; j <= 9; j++) disc(c, ...at([i / 2 * s.u[0] + j / 2 * s.v[0], i / 2 * s.u[1] + j / 2 * s.v[1]]), Math.abs(side) < .01 ? 5 : 3.6, '#7a5aa6', 0);
+        const still = !s.a && !s.b && !s.c, legs = [[s.a, s.u, C.M], [s.b, s.v, C.B], [s.c, s.w, C.O]]; if (still || s.free.length) for (const [v, col] of [[s.w, C.O], [s.v, C.B], [s.u, C.M]].slice(s.third ? 0 : 1)) { c.globalAlpha = still ? 1 : .4; PLANE.vec(c, g, v, col); c.globalAlpha = 1; }
+        let from = [0, 0]; for (const [n, v, col] of legs) { if (!n) continue; const d = [n * v[0], n * v[1]]; PLANE.vec(c, g, d, col, { from }); for (let k = 1; k < Math.abs(n); k++) disc(c, ...at([from[0] + d[0] * k / Math.abs(n), from[1] + d[1] * k / Math.abs(n)]), 5, C.W, 3); from = [from[0] + d[0], from[1] + d[1]]; } if (s.free.includes('v')) PLANE.knob(c, s, 'v', C.B);
+        if (s.star) { const [x, y] = at(s.star); star(c, x, y, 21 + 2 * Math.sin(t * 3)); } if (won && s.third) { const w = [s.a, s.b, s.c]; if (!s.ways.some(q => q.every((v, i) => v === w[i]))) s.ways.push(w); }
+        s.p = s.p.map((v, i) => Math.abs(end[i] - v) < .01 ? end[i] : v + (end[i] - v) * .22); const [x, y] = at(s.p), go = Math.hypot(end[0] - s.p[0], end[1] - s.p[1]) > .03; critter(c, 3, x, y - (won ? Math.abs(Math.sin(t * 6)) * 9 : 0), 25, C.M, { u: (t / 7) % 1, go: go ? t * 2.4 : undefined, look: s.star ? { x: Math.sign(s.star[0] - s.p[0]), y: -Math.sign(s.star[1] - s.p[1]) * .8 } : { x: 0, y: 0 }, arms: won ? [[-27, -18], [27, -18]] : [] });
+        if (s.third) PLANE.board(c, W, `գտնված ձևեր՝ ${s.ways.length}`, s.ways.length > 1 ? '#c4ebbf' : C.W, { size: 19, left: true });
+    },
+};
+
+// Guided experiments after the pattern of fizika.am, one idea in each: chapters, one big scene, a guess before the answer,
 // tasks that the scene checks itself, and «what if» questions at the end. Each lab lives in its own lab-*.js:
-//   id, t title, d one sentence, l levels (s school, u university), min minutes, sections (sections.js), re (what to read next), chapters [name, set(s)], what [[question, answer]]
+//   id, t title, d one sentence, l levels (s school, u university), min minutes, sections (sections.js), re (what to read next), chapters [name, set(s)], what [[question, answer]],
+//   g the group on the page, videos [[title, YouTube id, language, channel]]
 //   steps { c chapter, t text, do task, ok(s), after(s) shown when the task is done, guess [question, options, right one, why], set(s), ctl [ids] }
 //   start() a fresh state; ctl { id: { k: slider | btn | pick, ... } }; live(s) numbers under the text
 //   draw(c, W, H, s, t); grab(s, x, y) something under the pointer or null; move(s, x, y, held); drop(s, x, y, held); key(s, dx, dy, enter)
-const LABS = [LAB_ROAD, LAB_CITIES, LAB_MATRIX, LAB_FOURIER], labById = Object.fromEntries(LABS.map(L => [L.id, L]));
+const LABS = [LAB_SPAN, LAB_MATRIX, LAB_DET, LAB_EIGEN, LAB_SHADOW, LAB_BASIS, LAB_ROAD, LAB_FOURIER, LAB_CITIES], LABGROUPS = [['linear', 'Գծային հանրահաշիվ'], ['analysis', 'Անալիզ'], ['discrete', 'Դիսկրետ մաթեմատիկա']], labById = Object.fromEntries(LABS.map(L => [L.id, L]));
 const labCard = L => `<a class="labcard" href="#experiment-${L.id}">${art('lab-' + L.id, 1)}<div>${levels(L.l)}<h3>${show(L.t)}</h3><p>${show(L.d)}</p><p class="meta">${L.chapters.length} գլուխ, մոտ ${L.min} րոպե</p></div></a>`;
 let lab = null;
 
@@ -1204,6 +1452,7 @@ function labPage(L) {
         <div class="lab"><nav class="chaps" aria-label="Գլուխներ">${L.chapters.map(([n], i) => `<button data-ch="${i}"><b>${i + 1}</b><span>${show(n)}</span></button>`).join('')}</nav>
         <div class="floor"><div class="scene"><canvas tabindex="0" role="application" aria-label="${esc(L.see)}"></canvas><div class="ctl"></div></div><div class="story"><div class="say" aria-live="polite"></div><div class="live"></div><p class="step"><button data-go="-1" aria-label="Նախորդը">${ic('back')}</button><span></span><button data-go="1" class="next">Հաջորդը</button><button data-go="skip" class="skip">Բաց թողնել</button></p></div></div></div>
         <section><h2>Իսկ եթե…</h2><div class="what">${L.what.map(([q, a]) => `<details><summary>${show(q)}</summary><p>${show(a)}</p></details>`).join('')}</div></section>
+        <section><h2>Նույնը՝ տեսանյութով</h2><ul class="sites big">${L.videos.map(([n, id, l, by]) => `<li>${ic('lectures')}<div>${ext('https://www.youtube.com/watch?v=' + id, n)} ${flag(l)}<small>${show(by)}</small></div></li>`).join('')}</ul></section>
         <section class="after"><div><h2>Շարունակել</h2>${sectionLinks(L.sections)}${items.length ? byKind(items) : ''}</div><div><h2>Հաջորդ փորձը</h2>${labCard(next)}</div></section>`, start: () => startLab(L), stop: () => { lab?.L.stop?.(lab.s); lab = null; } };
 }
 function startLab(L) {
@@ -1820,7 +2069,7 @@ const PAGE = {
         <section><div class="line"><h2>Հետաքրքիր խնդիրներ</h2>${all('#problems', `Բոլոր ${ASKS.length} խնդիրները`)}</div><div class="asks">${asksToday(3).map(askCard).join('')}</div></section>
         <section><div class="line"><h2>Գործիքներ</h2>${all('#tools', `Բոլոր ${allTools.length} գործիքները`)}</div><div class="bench"><div><h3>Գտնել գիրք</h3><p>Որոնեք միանգամից մեր գրադարանում և Open Library-ում։</p>${bookForm('')}</div><ul class="short">${['GeoGebra', 'Desmos', 'WolframAlpha', 'Overleaf', 'Detexify', 'Անգլերեն-հայերեն բառարան'].map(n => toolRow(allTools.find(t => t.n === n))).join('')}</ul></div></section>
         <section><h2>ԱԲ և մաթեմատիկա</h2><ul class="ideas">${[['robot', 'Ի՞նչ վիճակ է', `${CLAIMS.length} արդյունք ժամանակի գծի վրա. որն է ստուգված և ինչպես։`, '#ai'], ['chat', 'Սովորել ԱԲ-ով', `${STUDY.length} օրինակ. թող Սոկրատեսի պես հարցեր տա, քննի ձեզ կամ խաղալիք սարքի։`, '#llm'], ['check', 'Lean', 'Ծրագիր, որն ապացույցի ամեն քայլը ստուգում է։', '#lean']].map(([i, t, x, u]) => `<li><a href="${u}">${ic(i)}<div><b>${show(t)}</b><small>${show(x)}</small></div></a></li>`).join('')}</ul></section>
-        <section><div class="line"><h2>Ինտերակտիվ</h2>${all('#experiments', `Բոլոր ${LABS.length} փորձերը`)}</div><div class="labs">${LABS.slice(0, 2).map(labCard).join('')}</div></section>
+        <section><div class="line"><h2>Ինտերակտիվ</h2>${all('#experiments', `Բոլոր ${LABS.length} փորձերը`)}</div><div class="labs many">${['det', 'eigen', 'road'].map(id => labCard(labById[id])).join('')}</div></section>
         <section><div class="line"><h2>Մաթեմատիկայի քարտեզ</h2><p class="key"><i></i>Դեղին շրջանակով և կետով ${PLACES.length} անունները սեղմվում են</p></div>${mapHTML()}</section>
         <section><div class="line"><h2>Համայնք</h2>${all('#community', 'Բոլոր ալիքներն ու խմբերը')}</div><div class="wide">${sites(LISTS.community)}</div></section>` }),
     subjects: () => ({ nav: 'subjects', title: 'Առարկաներ', html: head({ way: [['', 'Առարկաներ']], title: 'Առարկաներ', text: 'Տասներկու առարկա՝ տեսադասերով, գրքերով և խնդրագրքերով։ Բաժանումը նույնն է, ինչ ՄաթԹիմի հավաքածուում։', under: tabs('subjects', 'subjects') }) + `<ul class="list">${SUBJECTS.map(s => `<li><a href="#subject-${s.id}">${art(s.id, 1)}</a><div><h2><a href="#subject-${s.id}">${show(s.n)}</a></h2><p>${show(s.t)}</p>${sectionLinks(sectionsOf(s))}${counts(s)}</div></li>`).join('')}</ul>` }),
@@ -1834,7 +2083,7 @@ const PAGE = {
         start: r => { const f = $('#tq'); f.value = r.par.get('q') || ''; f.oninput = () => { const p = new URLSearchParams(f.value.trim() ? { q: f.value } : {}); replace('terms', p); drawTerms(p); }; drawTerms(r.par); }, update: r => { $('#tq').value = r.par.get('q') || ''; drawTerms(r.par); } }),
     school: () => ({ nav: 'school', title: 'Դպրոց', html: head({ way: [['', 'Դպրոց']], title: 'Դպրոց', text: 'Տեսադասեր, օլիմպիադաներ, դասագրքեր և ալիքներ։ Տեսադասերը Հանրային հեռուստաընկերության հեռարձակումներից են, 2017-2018 թվականներից։', side: art('school'), under: tabs('school', 'school') }) + `<div class="bands">${qarakusiBand()}${areciBand()}</div>` + parts('school', [['lessons', 'Տեսադասեր', DATA.lessons.length, `<input class="field" id="sq" type="search" autocomplete="off" placeholder="Եռանկյուն, կոտորակ, 36" aria-label="Փնտրել դաս"><div id="found" aria-live="polite"></div>`, 'lesson'], ['olympiads', 'Օլիմպիադաներ', OLYMPIADS.length, `<ul class="rows">${OLYMPIADS.map(([n, u, d]) => toolRow({ n, u: [[n, u]], d })).join('')}</ul>`, 'medal'], ['books', 'Դասագրքեր', GRADES.length, gradeCards(), 'book'], ['links', 'Ալիքներ, կայքեր, խմբեր', 0, sites(LISTS.school.filter(i => i.t[0] !== '[')), 'link']]),
         start: () => { const f = $('#sq'); f.oninput = () => drawLessons(f.value); drawLessons(''); } }),
-    experiments: () => ({ nav: 'experiments', title: 'Ինտերակտիվ', html: head({ way: [['', 'Ինտերակտիվ']], title: 'Ինտերակտիվ', text: 'Քիչ, բայց խորը։ Ամեն փորձը մի պատմություն է՝ հինգ գլխով. նախ կռահում ես, հետո ձեռքով ստուգում։', side: art('toys') }) + `<div class="labs">${LABS.map(labCard).join('')}</div>` }),
+    experiments: () => ({ nav: 'experiments', title: 'Ինտերակտիվ', html: head({ way: [['', 'Ինտերակտիվ']], title: 'Ինտերակտիվ', text: 'Ամեն փորձի մեջ մեկ գաղափար է. նախ կռահում եք, հետո ձեռքով ստուգում, վերջում՝ տեսանյութ նույն թեմայով։ Շարունակում ենք ավելացնել։', side: art('toys') }) + parts('experiments', LABGROUPS.map(([g, n]) => { const l = LABS.filter(L => L.g === g); return [g, n, l.length, `<div class="labs many">${l.map(labCard).join('')}</div>`, 'experiment']; })) }),
     problems: r => { const w = r.par.get('for'), l = ASKS.filter(p => !w || p.l.includes(w)); return { nav: 'problems', title: 'Հետաքրքիր խնդիրներ', html: head({ way: [['', 'Խնդիրներ']], title: 'Հետաքրքիր խնդիրներ', text: 'Նախ մտածեք, հետո նայեք պատասխանը։ Լուծումները կարճ տեսանյութերում են, գրեթե բոլորը՝ «Համալսարանական մաթեմատիկա» ալիքում։', side: art('puzzle'), under: tabs('problems', 'problems') }) + `<nav class="pick" aria-label="Ում համար">${[['', 'Բոլորը'], ['s', 'Դպրոցի համար'], ['u', 'Համալսարանի համար']].map(([k, n]) => `<a href="#problems${k && '?for=' + k}"${(w || '') === k ? ' aria-current="true"' : ''}>${k ? ic(WHOM[k][0]) : ''}${n} <small>${ASKS.filter(p => !k || p.l.includes(k)).length}</small></a>`).join('')}</nav><div class="asks">${l.map(askCard).join('')}</div><section class="more"><h2>Էլի խնդիրներ եք ուզում</h2><p>${ext(QK + 'problem', 'Քառակուսու խնդիրների բանկում')} դրանք ${num(QARAKUSI.count.problems)}-ն են՝ ըստ դասարանի և բարդության։ Իսկ համալսարանի համար բացեք ${`<a href="#library?type=problems">խնդրագրքերը</a>`}։</p></section>` }; },
     qarakusi: () => ({ nav: 'school', title: 'Քառակուսի', html: head({ way: [['school', 'Դպրոց'], ['', 'Քառակուսի']], title: 'Քառակուսի', text: `Կրթական հիմնադրամ և կայք՝ ${ext('https://qarakusi.am/', 'qarakusi.am')}։ Տնօրենը մաթեմատիկոս Սմբատ Գոգյանն է։ Խնդիրներ, դասեր, դասագրքեր և վերապատրաստումներ՝ հայերեն։`, side: art('qarakusi'), under: tabs('school', 'qarakusi') + `<p class="btns">${goOut('https://qarakusi.am/', 'online', 'qarakusi.am')}${goOut(QTUBE, 'lectures', 'YouTube ալիքը')}${goOut('https://areci.am/', 'hex', 'areci.am')}</p>` })
         + parts('qarakusi', [['site', 'Կայքերը', 0, `<ul class="sites big">${QARAKUSI.site.map(linkRow).join('')}</ul>`, 'square'], ['books', 'Դասագրքեր', GRADES.length, gradeCards(), 'book'],
@@ -1952,7 +2201,7 @@ function bookBox(form) { form.onsubmit = e => { e.preventDefault(); const q = $(
 let looping = false;
 
 // ---- drawings: beside a title they run; in a list they take turns, so that only a few move at once, and the one under the pointer always does ----
-const LOOP = 7, TURN = 17, REST = { analysis: .37, discrete: .44, probability: .83, diffeq: .1, numerical: .14, ml: .6, analysis2: .42, order: .7, biology: .6, logic: .6, school: .7, tools: .5, ai: .6, qarakusi: .9, 'ask-prisoners': .7, 'ask-duel': .4, 'ask-josephus': .86, 'ask-infinity': .6, 'ask-hamlet': .8, 'ask-meeting': .6, 'ask-triangle': .26, 'ask-bertrand': .5, 'ask-hanoi': .02, 'ask-monty': .42, 'ask-revolver': .04, rlvr: .52, brain: .16, 'lab-road': .16, 'lab-cities': .5, 'lab-matrix': .2, 'lab-fourier': .5, areci: .1, picks: .5, team: .5, sets: .3, numbers: .6, graphs: .66, systems: .1, crypto: .6, statistics: .6, optimization: .5, games: .82, measure: .7, complex: .13, trig: .12, dynamics: .1, chaos: .5, origins: .75, 't-analysis': .2, 't-geometry': .12, 't-diffeq': .6, 't-numerical': .45, 't-ml': .3 };
+const LOOP = 7, TURN = 17, REST = { analysis: .37, discrete: .44, probability: .83, diffeq: .1, numerical: .14, ml: .6, analysis2: .42, order: .7, biology: .6, logic: .6, school: .7, tools: .5, ai: .6, qarakusi: .9, 'ask-prisoners': .7, 'ask-duel': .4, 'ask-josephus': .86, 'ask-infinity': .6, 'ask-hamlet': .8, 'ask-meeting': .6, 'ask-triangle': .26, 'ask-bertrand': .5, 'ask-hanoi': .02, 'ask-monty': .42, 'ask-revolver': .04, rlvr: .52, brain: .16, 'lab-road': .16, 'lab-cities': .5, 'lab-matrix': .2, 'lab-span': .6, 'lab-det': .3, 'lab-eigen': .3, 'lab-shadow': .15, 'lab-basis': .5, 'lab-fourier': .5, areci: .1, picks: .5, team: .5, sets: .3, numbers: .6, graphs: .66, systems: .1, crypto: .6, statistics: .6, optimization: .5, games: .82, measure: .7, complex: .13, trig: .12, dynamics: .1, chaos: .5, origins: .75, 't-analysis': .2, 't-geometry': .12, 't-diffeq': .6, 't-numerical': .45, 't-ml': .3 };
 let arts = [], gaze = { x: 0, y: 0 };
 const inSight = new IntersectionObserver(es => es.forEach(e => { const a = arts.find(x => x.cv === e.target); if (a) a.seen = e.isIntersecting; }), { rootMargin: '60px' });
 function mountArt() {
