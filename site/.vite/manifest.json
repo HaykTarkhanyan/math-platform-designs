@@ -1,0 +1,185 @@
+{
+  "_art-BB_AEeON.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/art-BB_AEeON.js",
+    "name": "art",
+    "imports": [
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "_framework-DQkoM9-d.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/framework-DQkoM9-d.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-CTALX2i7.js"
+    ]
+  },
+  "_icons-DoDt1eqW.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/icons-DoDt1eqW.js",
+    "name": "icons",
+    "imports": [
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "_lab-det-CDyLkvMl.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/lab-det-CDyLkvMl.js",
+    "name": "lab-det",
+    "imports": [
+      "_art-BB_AEeON.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "_rolldown-runtime-CTALX2i7.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/rolldown-runtime-CTALX2i7.js",
+    "name": "rolldown-runtime"
+  },
+  "_topics-QXAk2ySp.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/topics-QXAk2ySp.js",
+    "name": "topics",
+    "imports": [
+      "_art-BB_AEeON.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "_util-CwUSg6wW.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/util-CwUSg6wW.js",
+    "name": "util"
+  },
+  "app/(math)/boot.tsx": {
+    "file": "math-platform-designs/site/_next/static/chunks/boot-nM2FIGpZ.js",
+    "name": "boot",
+    "src": "app/(math)/boot.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-CTALX2i7.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-DQkoM9-d.js"
+    ],
+    "dynamicImports": [
+      "math/client.js"
+    ]
+  },
+  "math/client.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/client-CIFtpKKn.js",
+    "name": "client",
+    "src": "math/client.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry",
+      "_art-BB_AEeON.js",
+      "_topics-QXAk2ySp.js",
+      "_lab-det-CDyLkvMl.js",
+      "_util-CwUSg6wW.js"
+    ],
+    "dynamicImports": [
+      "math/pages.js",
+      "math/content/lean.js",
+      "math/content/study.js",
+      "math/content/manim.js",
+      "math/labs/labs.js"
+    ]
+  },
+  "math/content/lean.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/lean-BrJV4BkV.js",
+    "name": "lean",
+    "src": "math/content/lean.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_icons-DoDt1eqW.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "math/content/manim.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/manim-B2XFD4XM.js",
+    "name": "manim",
+    "src": "math/content/manim.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "math/content/study.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/study-evTGggID.js",
+    "name": "study",
+    "src": "math/content/study.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_art-BB_AEeON.js",
+      "_icons-DoDt1eqW.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "math/labs/labs.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/labs-fQjie2BM.js",
+    "name": "labs",
+    "src": "math/labs/labs.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_art-BB_AEeON.js",
+      "_icons-DoDt1eqW.js",
+      "_lab-det-CDyLkvMl.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "math/pages.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/pages-BxVgXA8T.js",
+    "name": "pages",
+    "src": "math/pages.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_icons-DoDt1eqW.js",
+      "math/content/lean.js",
+      "math/content/manim.js",
+      "_topics-QXAk2ySp.js",
+      "math/content/study.js",
+      "math/labs/labs.js",
+      "_util-CwUSg6wW.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-BvOeNUW7.js",
+    "name": "app-route-prefetch-policy",
+    "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-C-V_ODOs.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-CTALX2i7.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-DQkoM9-d.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/streamed-icons.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/streamed-icons-BiRdvb9X.js",
+    "name": "streamed-icons",
+    "src": "node_modules/vinext/dist/shims/streamed-icons.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-CTALX2i7.js",
+      "_framework-DQkoM9-d.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "math-platform-designs/site/_next/static/chunks/index-Dt4_xPIb.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-CTALX2i7.js",
+      "_framework-DQkoM9-d.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+      "virtual:vinext-app-browser-entry",
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "node_modules/vinext/dist/shims/streamed-icons.js",
+      "app/(math)/boot.tsx"
+    ]
+  }
+}
