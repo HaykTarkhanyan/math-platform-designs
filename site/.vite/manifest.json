@@ -1,9 +1,9 @@
 {
-  "_art-Bso5BLD2.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/art-Bso5BLD2.js",
+  "_art-8XJVSwut.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/art-8XJVSwut.js",
     "name": "art",
     "imports": [
-      "_util-CIROqk3t.js"
+      "_util-CU_s_Jy7.js"
     ]
   },
   "_framework-DQkoM9-d.js": {
@@ -13,47 +13,47 @@
       "_rolldown-runtime-CTALX2i7.js"
     ]
   },
-  "_globe-2VhGhMAL.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/globe-2VhGhMAL.js",
+  "_globe-DtjGFvx6.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/globe-DtjGFvx6.js",
     "name": "globe",
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
-  "_icons-Bqo4Gy2g.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/icons-Bqo4Gy2g.js",
+  "_icons-CXEBXKQu.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/icons-CXEBXKQu.js",
     "name": "icons",
     "imports": [
-      "_util-CIROqk3t.js"
+      "_util-CU_s_Jy7.js"
     ]
   },
-  "_lab-lln-Bm9fIqHH.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/lab-lln-Bm9fIqHH.js",
+  "_lab-lln-CqkcICXi.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/lab-lln-CqkcICXi.js",
     "name": "lab-lln",
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
   "_rolldown-runtime-CTALX2i7.js": {
     "file": "math-platform-designs/site/_next/static/chunks/rolldown-runtime-CTALX2i7.js",
     "name": "rolldown-runtime"
   },
-  "_topics-BU2wgQFV.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/topics-BU2wgQFV.js",
+  "_topics-B3L4CTsx.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/topics-B3L4CTsx.js",
     "name": "topics",
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
-  "_util-CIROqk3t.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/util-CIROqk3t.js",
+  "_util-CU_s_Jy7.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/util-CU_s_Jy7.js",
     "name": "util"
   },
   "app/(math)/boot.tsx": {
-    "file": "math-platform-designs/site/_next/static/chunks/boot-C0Nxy3_Y.js",
+    "file": "math-platform-designs/site/_next/static/chunks/boot-z0O1tEJV.js",
     "name": "boot",
     "src": "app/(math)/boot.tsx",
     "isDynamicEntry": true,
@@ -67,17 +67,17 @@
     ]
   },
   "math/client.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/client-DP6ucGS-.js",
+    "file": "math-platform-designs/site/_next/static/chunks/client-DWp4blRi.js",
     "name": "client",
     "src": "math/client.js",
     "isDynamicEntry": true,
     "imports": [
       "virtual:vinext-app-browser-entry",
-      "_art-Bso5BLD2.js",
-      "_topics-BU2wgQFV.js",
-      "_globe-2VhGhMAL.js",
-      "_lab-lln-Bm9fIqHH.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_topics-B3L4CTsx.js",
+      "_globe-DtjGFvx6.js",
+      "_lab-lln-CqkcICXi.js",
+      "_util-CU_s_Jy7.js"
     ],
     "dynamicImports": [
       "math/pages.js",
@@ -85,79 +85,90 @@
       "math/content/study.js",
       "math/content/manim.js",
       "math/labs/labs.js",
-      "math/draw/atlas.js"
+      "math/draw/atlas.js",
+      "math/eggs.js"
     ]
   },
   "math/content/lean.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/lean-D78l2W29.js",
+    "file": "math-platform-designs/site/_next/static/chunks/lean-BtFdx8c4.js",
     "name": "lean",
     "src": "math/content/lean.js",
     "isDynamicEntry": true,
     "imports": [
-      "_icons-Bqo4Gy2g.js",
-      "_util-CIROqk3t.js"
+      "_icons-CXEBXKQu.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
   "math/content/manim.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/manim-B_XKSpRh.js",
+    "file": "math-platform-designs/site/_next/static/chunks/manim-DPSawElk.js",
     "name": "manim",
     "src": "math/content/manim.js",
     "isDynamicEntry": true,
     "imports": [
-      "_util-CIROqk3t.js"
+      "_util-CU_s_Jy7.js"
     ]
   },
   "math/content/study.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/study-CGGiZgS2.js",
+    "file": "math-platform-designs/site/_next/static/chunks/study-C5njutPG.js",
     "name": "study",
     "src": "math/content/study.js",
     "isDynamicEntry": true,
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_icons-Bqo4Gy2g.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_icons-CXEBXKQu.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
   "math/draw/atlas.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/atlas-JT7tc6Bm.js",
+    "file": "math-platform-designs/site/_next/static/chunks/atlas-cE5nwMEf.js",
     "name": "atlas",
     "src": "math/draw/atlas.js",
     "isDynamicEntry": true,
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_globe-2VhGhMAL.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_globe-DtjGFvx6.js",
+      "_util-CU_s_Jy7.js"
+    ]
+  },
+  "math/eggs.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/eggs-BRo1O75H.js",
+    "name": "eggs",
+    "src": "math/eggs.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_art-8XJVSwut.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
   "math/labs/labs.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/labs-Dfxih2D9.js",
+    "file": "math-platform-designs/site/_next/static/chunks/labs-BRtAiyNI.js",
     "name": "labs",
     "src": "math/labs/labs.js",
     "isDynamicEntry": true,
     "imports": [
-      "_art-Bso5BLD2.js",
-      "_icons-Bqo4Gy2g.js",
-      "_lab-lln-Bm9fIqHH.js",
-      "_util-CIROqk3t.js"
+      "_art-8XJVSwut.js",
+      "_icons-CXEBXKQu.js",
+      "_lab-lln-CqkcICXi.js",
+      "_util-CU_s_Jy7.js"
     ]
   },
   "math/pages.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/pages-B92yObWy.js",
+    "file": "math-platform-designs/site/_next/static/chunks/pages-D7-bX47J.js",
     "name": "pages",
     "src": "math/pages.js",
     "isDynamicEntry": true,
     "imports": [
-      "_icons-Bqo4Gy2g.js",
+      "_icons-CXEBXKQu.js",
       "math/content/lean.js",
       "math/content/manim.js",
-      "_topics-BU2wgQFV.js",
+      "_topics-B3L4CTsx.js",
       "math/content/study.js",
       "math/labs/labs.js",
-      "_util-CIROqk3t.js"
+      "_util-CU_s_Jy7.js"
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-B3_oKP3z.js",
+    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-Dc9eUwsb.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -166,7 +177,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-Cawgh0b6.js",
+    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-DP0rtUj2.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -177,7 +188,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/streamed-icons-cn5MR0Va.js",
+    "file": "math-platform-designs/site/_next/static/chunks/streamed-icons-BSGKV_Qr.js",
     "name": "streamed-icons",
     "src": "node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -187,7 +198,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "math-platform-designs/site/_next/static/chunks/index-FlBwvOqB.js",
+    "file": "math-platform-designs/site/_next/static/chunks/index-Djpt6i5U.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
