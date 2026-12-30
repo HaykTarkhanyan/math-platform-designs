@@ -57,7 +57,7 @@
     "name": "util"
   },
   "app/(math)/boot.tsx": {
-    "file": "math-platform-designs/site/_next/static/chunks/boot-BxiS6zO3.js",
+    "file": "math-platform-designs/site/_next/static/chunks/boot-DYD-bVm2.js",
     "name": "boot",
     "src": "app/(math)/boot.tsx",
     "isDynamicEntry": true,
@@ -71,7 +71,7 @@
     ]
   },
   "math/client.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/client-DwOvJDjV.js",
+    "file": "math-platform-designs/site/_next/static/chunks/client-DF7EjnS5.js",
     "name": "client",
     "src": "math/client.js",
     "isDynamicEntry": true,
@@ -147,7 +147,7 @@
     ]
   },
   "math/labs/labs.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/labs-CJj0XEYy.js",
+    "file": "math-platform-designs/site/_next/static/chunks/labs-DC_fKO0z.js",
     "name": "labs",
     "src": "math/labs/labs.js",
     "isDynamicEntry": true,
@@ -170,7 +170,7 @@
     ]
   },
   "math/pages.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/pages-cmPnyIQ5.js",
+    "file": "math-platform-designs/site/_next/static/chunks/pages-5NQVZOTd.js",
     "name": "pages",
     "src": "math/pages.js",
     "isDynamicEntry": true,
@@ -186,7 +186,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-BXtJLXQG.js",
+    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-tU-mbnjb.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -195,7 +195,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-CWX4ZeFL.js",
+    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-B6Xh0uMd.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -216,7 +216,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "math-platform-designs/site/_next/static/chunks/index-BAY4_ZZJ.js",
+    "file": "math-platform-designs/site/_next/static/chunks/index-CTmSkBEk.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
