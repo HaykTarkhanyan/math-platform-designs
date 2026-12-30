@@ -28,9 +28,9 @@
       "_util-CwUSg6wW.js"
     ]
   },
-  "_lab-det-DIUAXFAv.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/lab-det-DIUAXFAv.js",
-    "name": "lab-det",
+  "_lab-lln-DazDSRY9.js": {
+    "file": "math-platform-designs/site/_next/static/chunks/lab-lln-DazDSRY9.js",
+    "name": "lab-lln",
     "imports": [
       "_art-CtIRY3Yb.js",
       "_util-CwUSg6wW.js"
@@ -53,7 +53,7 @@
     "name": "util"
   },
   "app/(math)/boot.tsx": {
-    "file": "math-platform-designs/site/_next/static/chunks/boot-edUQnG5k.js",
+    "file": "math-platform-designs/site/_next/static/chunks/boot-B2lXfwv4.js",
     "name": "boot",
     "src": "app/(math)/boot.tsx",
     "isDynamicEntry": true,
@@ -67,7 +67,7 @@
     ]
   },
   "math/client.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/client-CAGbjM4j.js",
+    "file": "math-platform-designs/site/_next/static/chunks/client-DpfZvr1Y.js",
     "name": "client",
     "src": "math/client.js",
     "isDynamicEntry": true,
@@ -76,7 +76,7 @@
       "_art-CtIRY3Yb.js",
       "_topics-BNQ-rqgZ.js",
       "_globe-CMMkU0Qx.js",
-      "_lab-det-DIUAXFAv.js",
+      "_lab-lln-DazDSRY9.js",
       "_util-CwUSg6wW.js"
     ],
     "dynamicImports": [
@@ -130,19 +130,19 @@
     ]
   },
   "math/labs/labs.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/labs-BuRINBn7.js",
+    "file": "math-platform-designs/site/_next/static/chunks/labs-mmmm69EK.js",
     "name": "labs",
     "src": "math/labs/labs.js",
     "isDynamicEntry": true,
     "imports": [
       "_art-CtIRY3Yb.js",
       "_icons-B_xfpd4m.js",
-      "_lab-det-DIUAXFAv.js",
+      "_lab-lln-DazDSRY9.js",
       "_util-CwUSg6wW.js"
     ]
   },
   "math/pages.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/pages-eHBrEFOo.js",
+    "file": "math-platform-designs/site/_next/static/chunks/pages-1CdTVfX6.js",
     "name": "pages",
     "src": "math/pages.js",
     "isDynamicEntry": true,
@@ -157,7 +157,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-DCUfRZiQ.js",
+    "file": "math-platform-designs/site/_next/static/chunks/app-route-prefetch-policy-P5FytUjf.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -166,7 +166,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-CModN3eM.js",
+    "file": "math-platform-designs/site/_next/static/chunks/layout-segment-context-C6kCwZgM.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -187,7 +187,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "math-platform-designs/site/_next/static/chunks/index-DnJDecQE.js",
+    "file": "math-platform-designs/site/_next/static/chunks/index-BxpibEtS.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
